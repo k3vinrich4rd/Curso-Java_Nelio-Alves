@@ -6,7 +6,7 @@ public class UtilizandoScannerInt {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         int x = input.nextInt();
-        System.out.println("Você digitou: " + x);
+        System.out.println("VocÃª digitou: " + x);
         input.close();
     }
 }

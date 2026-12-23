@@ -1,6 +1,6 @@
 package exerciciosbasicos;
 /*
-7 - Crie um algoritmo que lÍ o sal·rio de um funcion·rio, reajusta o sal·rio em 7% e mostra o resultado.
+7 - Crie um algoritmo que l√™ o sal√°rio de um funcion√°rio, reajusta o sal√°rio em 7% e mostra o resultado.
  */
 
 import java.util.Scanner;

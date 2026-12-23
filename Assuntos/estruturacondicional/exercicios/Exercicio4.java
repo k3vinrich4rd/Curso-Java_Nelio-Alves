@@ -3,8 +3,8 @@ package estruturacondicional.exercicios;
 import java.util.Scanner;
 
 /*
-Leia a hora inicial e a hora final de um jogo. A seguir calcule a duraÁ„o do jogo, sabendo que o mesmo pode
-comeÁar em um dia e terminar em outro, tendo uma duraÁ„o mÌnima de 1 hora e m·xima de 24 horas
+Leia a hora inicial e a hora final de um jogo. A seguir calcule a dura√ß√£o do jogo, sabendo que o mesmo pode
+come√ßar em um dia e terminar em outro, tendo uma dura√ß√£o m√≠nima de 1 hora e m√°xima de 24 horas
  */
 public class Exercicio4 {
     public static void main(String[] args) {

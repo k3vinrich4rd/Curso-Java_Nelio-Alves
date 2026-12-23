@@ -3,7 +3,7 @@ package exerciciosbasicos;
 import java.util.Scanner;
 
 /*
-6 - Crie um algoritmo que lê dois números, X e Y, e mostra o resto da divisão entre eles.
+6 - Crie um algoritmo que lÃª dois nÃºmeros, X e Y, e mostra o resto da divisÃ£o entre eles.
  */
 public class Exercicio6 {
     public static void main(String[] args) {

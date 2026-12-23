@@ -3,8 +3,8 @@ package exerciciosbasicos;
 import java.util.Scanner;
 
 /*
-12 - Crie um algoritmo que solicite o nome, o endereço e o telefone do usuário
- e depois mostra os dados digitados em uma única linha.
+12 - Crie um algoritmo que solicite o nome, o endereÃ§o e o telefone do usuÃ¡rio
+ e depois mostra os dados digitados em uma Ãºnica linha.
  */
 public class Exercicio12 {
     public static void main(String[] args) {

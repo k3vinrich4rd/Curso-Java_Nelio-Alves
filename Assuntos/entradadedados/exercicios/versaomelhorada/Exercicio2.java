@@ -4,10 +4,10 @@ import java.util.InputMismatchException;
 import java.util.Scanner;
 
 /*
-Faça um programa para ler o valor do raio de um círculo,
-e depois mostrar o valor da área deste círculo com quatro
+FaÃ§a um programa para ler o valor do raio de um cÃ­rculo,
+e depois mostrar o valor da Ã¡rea deste cÃ­rculo com quatro
 casas decimais conforme exemplos.
-Fórmula da área: area = ? . raio2
+FÃ³rmula da Ã¡rea: area = ? . raio2
 Considere o valor de ? = 3.14159
 
 */

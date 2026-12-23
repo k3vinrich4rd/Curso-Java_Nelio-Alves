@@ -2,7 +2,7 @@ package comportamentodememoriaarrayslistas.vetores.exercicios.exercicio6;
 
 import java.util.Scanner;
 
-public class HighestPosition { //Posição do maior valor
+public class HighestPosition { //PosiÃ§Ã£o do maior valor
     public static void main(String[] args) {
 
         Scanner input = new Scanner(System.in);
@@ -12,7 +12,7 @@ public class HighestPosition { //Posição do maior valor
         double[] numbers = new double[(int) n];
 
         for (int i = 0; i < numbers.length; i++) {
-            System.out.print("Enter " + (i + 1) + "º number: ");
+            System.out.print("Enter " + (i + 1) + "Âº number: ");
             numbers[i] = input.nextDouble();
         }
 

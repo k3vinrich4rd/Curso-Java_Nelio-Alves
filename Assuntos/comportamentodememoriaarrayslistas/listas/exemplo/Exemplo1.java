@@ -63,12 +63,12 @@ public class Exemplo1 {
         List<String> result = list.stream().filter(names -> names.charAt(0) == 'V').collect(Collectors.toList());
         Passo a passo acima:
         Converte para stream,
-        faz a operação lambda e
+        faz a operaÃ§Ã£o lambda e
          depois voltar para lista
          */
 
         /*
-        stream: Aceita operações com expressões lambdas
+        stream: Aceita operaÃ§Ãµes com expressÃµes lambdas
          */
 
 

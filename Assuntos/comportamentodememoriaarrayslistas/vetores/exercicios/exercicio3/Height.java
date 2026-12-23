@@ -3,11 +3,11 @@ package comportamentodememoriaarrayslistas.vetores.exercicios.exercicio3;
 
 import java.util.Scanner;
 
-public class Height { //MÈdia das alturas
+public class Height { //M√©dia das alturas
     public static void main(String[] args) {
 
         Scanner input = new Scanner(System.in);
-        System.out.print("Quantas pessoas ser„o digitadas? ");
+        System.out.print("Quantas pessoas ser√£o digitadas? ");
         int n = input.nextInt();
 
         String[] nomes = new String[n];
@@ -15,7 +15,7 @@ public class Height { //MÈdia das alturas
         double[] alturas = new double[n];
 
         for (int i = 0; i < n; i++) {
-            System.out.println("Dados da " + (i + 1) + "™ pessoa: ");
+            System.out.println("Dados da " + (i + 1) + "¬™ pessoa: ");
             System.out.print("Nome: ");
             nomes[i] = input.next();
             System.out.print("Idade: ");
@@ -30,7 +30,7 @@ public class Height { //MÈdia das alturas
         }
         double mediaDasAlturas = soma / n;
 
-        System.out.printf("\nAltura mÈdia: %.2f", mediaDasAlturas);
+        System.out.printf("\nAltura m√©dia: %.2f", mediaDasAlturas);
 
         int contador = 0;
         for (int i = 0; i < n; i++) {

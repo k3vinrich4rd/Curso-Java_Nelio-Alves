@@ -11,17 +11,17 @@ public class RealOuFalso {
 
         if (number != 1 && number != 2) {
             Scanner input2 = new Scanner(System.in);
-            System.out.println("Digite número novamente");
+            System.out.println("Digite nÃºmero novamente");
             int numeroNovo = input2.nextInt();
             if (numeroNovo == 1) {
-                System.out.println("Você pega brancas");
+                System.out.println("VocÃª pega brancas");
             } else {
-                System.out.println("Você não pega brancas");
+                System.out.println("VocÃª nÃ£o pega brancas");
             }
         } else if (number == 1) {
-            System.out.println("Você pega brancas");
+            System.out.println("VocÃª pega brancas");
         } else {
-            System.out.println("Você não pega brancas");
+            System.out.println("VocÃª nÃ£o pega brancas");
         }
 
 

@@ -6,7 +6,7 @@ import java.util.Scanner;
 
 public class TerceiraVersao {
 
-    public static void main(String[] args) { //FunÁ„o main (Por padr„o È est·tico)
+    public static void main(String[] args) { //Fun√ß√£o main (Por padr√£o √© est√°tico)
         Scanner input = new Scanner(System.in);
 
 

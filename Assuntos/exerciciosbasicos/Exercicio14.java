@@ -3,7 +3,7 @@ package exerciciosbasicos;
 import java.util.Scanner;
 
 /*
-14 - Crie um algoritmo que leia dois valores (x e y) e informe se eles s„o iguais.
+14 - Crie um algoritmo que leia dois valores (x e y) e informe se eles s√£o iguais.
  */
 public class Exercicio14 {
     public static void main(String[] args) {

@@ -3,7 +3,7 @@ package exerciciosbasicos;
 import java.util.Scanner;
 
 /*
-3 - Crie um algoritmo que leia um número inteiro e mostre seu antecessor.
+3 - Crie um algoritmo que leia um nÃºmero inteiro e mostre seu antecessor.
  */
 public class Exercicio3 {
     public static void main(String[] args) {

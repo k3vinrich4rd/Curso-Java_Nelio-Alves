@@ -2,7 +2,7 @@ package comportamentodememoriaarrayslistas.vetores.exercicios.exercicio5;
 
 import java.util.Scanner;
 
-public class NumbersPairs { //Números pares
+public class NumbersPairs { //NÃºmeros pares
     public static void main(String[] args) {
 
         Scanner input = new Scanner(System.in);
@@ -12,7 +12,7 @@ public class NumbersPairs { //Números pares
         int[] numbers = new int[n];
 
         for (int i = 0; i < numbers.length; i++) {
-            System.out.print("Enter " + (i + 1) + "º number: ");
+            System.out.print("Enter " + (i + 1) + "Âº number: ");
             numbers[i] = input.nextInt();
         }
 

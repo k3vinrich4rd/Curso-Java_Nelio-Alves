@@ -4,7 +4,7 @@ LocalDate d01 = LocalDate.now();
 Para instanciar uma data e hora a partir do agora:
 LocalDateTime d02 = LocalDateTime.now();
 
-Para instanciar uma data e hora a partir do agora(Com fuso hor·rio de londres):
+Para instanciar uma data e hora a partir do agora(Com fuso hor√°rio de londres):
 Instant d03 = Instant.now();
 
 Para instanciar uma  data a partir do agora(ISO-8859-1):

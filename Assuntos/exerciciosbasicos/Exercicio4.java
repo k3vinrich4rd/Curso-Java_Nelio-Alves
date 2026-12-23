@@ -3,7 +3,7 @@ package exerciciosbasicos;
 import java.util.Scanner;
 
 /*
-4 - Crie um algoritmo que lê dois números inteiros, X e Y, e mostre o resultado da multiplicação de x por y.
+4 - Crie um algoritmo que lÃª dois nÃºmeros inteiros, X e Y, e mostre o resultado da multiplicaÃ§Ã£o de x por y.
  */
 public class Exercicio4 {
     public static void main(String[] args) {

@@ -3,7 +3,7 @@ package exerciciosbasicos;
 import java.util.Scanner;
 
 /*
-11 - Crie um algoritmo que leia uma frase do usu·rio e escreva na tela exatamente o que o usu·rio digitar.
+11 - Crie um algoritmo que leia uma frase do usu√°rio e escreva na tela exatamente o que o usu√°rio digitar.
  */
 public class Exercicio11 {
     public static void main(String[] args) {

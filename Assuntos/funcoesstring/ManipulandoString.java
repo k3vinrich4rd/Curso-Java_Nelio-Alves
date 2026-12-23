@@ -5,15 +5,15 @@ public class ManipulandoString {
 
         String original = "abcde FGHIJ ABC abc DEFG     ";
 
-        String s01 = original.toLowerCase();// (toLoweCase = para minúsculas) Deixa as letras minúsculas
-        String s02 = original.toUpperCase();// (toUpperCase = para maiúsculas) Deixa as letras maiúsculas
-        String s03 = original.trim();// (trim = aparar) Elimina os espaços nos cantos da string
-        String s04 = original.substring(2);// forma uma nova string a partir do indice informado no parâmetro
-        String s05 = original.substring(2, 9);// forma uma nova string a partir do indice informado no parâmetro
+        String s01 = original.toLowerCase();// (toLoweCase = para minÃºsculas) Deixa as letras minÃºsculas
+        String s02 = original.toUpperCase();// (toUpperCase = para maiÃºsculas) Deixa as letras maiÃºsculas
+        String s03 = original.trim();// (trim = aparar) Elimina os espaÃ§os nos cantos da string
+        String s04 = original.substring(2);// forma uma nova string a partir do indice informado no parÃ¢metro
+        String s05 = original.substring(2, 9);// forma uma nova string a partir do indice informado no parÃ¢metro
         String s06 = original.replace('a', 'x');//replace = substituir (troca o oldChar pelo newChar)
         String s07 = original.replace("abc", "xy");//replace = substituir (troca o oldChar pelo newChar)
-        int i = original.indexOf("bc"); //Revela a posição inicial do indice da string
-        int j = original.lastIndexOf("bc"); // Revela a posição final do indice da string
+        int i = original.indexOf("bc"); //Revela a posiÃ§Ã£o inicial do indice da string
+        int j = original.lastIndexOf("bc"); // Revela a posiÃ§Ã£o final do indice da string
 
 
         System.out.println("Original: -" + original + "-");

@@ -1,6 +1,6 @@
 package enumeracoescomposicoes.exercicioresolvido2;
 
-public class Comment { //Coment·rio
+public class Comment { //Coment√°rio
     private String text;
 
     public Comment() {

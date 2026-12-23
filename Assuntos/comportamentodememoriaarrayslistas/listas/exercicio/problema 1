@@ -1,16 +1,16 @@
-Fazer um programa ler um n˙mero inteiro N e depois os dados (id, nome e salario) de N
-funcion·rios. N„o deve haver repetiÁ„o de id.
+Fazer um programa ler um n√∫mero inteiro N e depois os dados (id, nome e salario) de N
+funcion√°rios. N√£o deve haver repeti√ß√£o de id.
 
-Em seguida, efetuar o aumento de X por cento no sal·rio de um determinado funcion·rio.
-Para isso, o programa deve ler um id e o valor X. Se o id informado n„o existir, mostrar uma
-mensagem e abortar a operaÁ„o. Ao final, mostrar a listagem atualizada dos funcion·rios,
+Em seguida, efetuar o aumento de X por cento no sal√°rio de um determinado funcion√°rio.
+Para isso, o programa deve ler um id e o valor X. Se o id informado n√£o existir, mostrar uma
+mensagem e abortar a opera√ß√£o. Ao final, mostrar a listagem atualizada dos funcion√°rios,
 conforme exemplos.
 
-Lembre-se de aplicar a tÈcnica de encapsulamento para n„o permitir que o sal·rio possa ser
-livremente. Um sal·rio sÛ pode ser aumento com ase em uma operaÁ„o de aumento por porcentagem dada.
+Lembre-se de aplicar a t√©cnica de encapsulamento para n√£o permitir que o sal√°rio possa ser
+livremente. Um sal√°rio s√≥ pode ser aumento com ase em uma opera√ß√£o de aumento por porcentagem dada.
 
 
 
-AnotaÁıes:
-this n„o È obrigatÛrio quando se vai acessar um membro da classe
-e quando n„o se tem ambiguidade
+Anota√ß√µes:
+this n√£o √© obrigat√≥rio quando se vai acessar um membro da classe
+e quando n√£o se tem ambiguidade

@@ -3,8 +3,8 @@ package entradadedados.exercicios.versaomelhorada;
 import java.util.Scanner;
 
 /*
-Fazer um programa para ler o código de uma peça 1, o número de peças 1, o valor unitário de cada peça 1, o
-código de uma peça 2, o número de peças 2 e o valor unitário de cada peça 2. Calcule e mostre o valor a ser pago.
+Fazer um programa para ler o cÃ³digo de uma peÃ§a 1, o nÃºmero de peÃ§as 1, o valor unitÃ¡rio de cada peÃ§a 1, o
+cÃ³digo de uma peÃ§a 2, o nÃºmero de peÃ§as 2 e o valor unitÃ¡rio de cada peÃ§a 2. Calcule e mostre o valor a ser pago.
  */
 public class Exercicio5 {
     public static void main(String[] args) {

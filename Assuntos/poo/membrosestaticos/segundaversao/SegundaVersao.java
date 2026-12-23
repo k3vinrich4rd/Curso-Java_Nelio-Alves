@@ -7,7 +7,7 @@ import java.util.Scanner;
 public class SegundaVersao {
 
 
-    public static void main(String[] args) { //FunÁ„o main (Por padr„o È est·tico)
+    public static void main(String[] args) { //Fun√ß√£o main (Por padr√£o √© est√°tico)
         Scanner input = new Scanner(System.in);
         Calculator calculator = new Calculator();
 
@@ -27,9 +27,9 @@ public class SegundaVersao {
     }
 
     /*
-        N„o podemos chamar um mÈtodo que n„o est·tico dentro de um mÈtodo est·tico,
-        ent„o na mesma classe n„o se pode chamar dentro de um mÈtodo est·tico
-        outros mÈtodos que n„o sejam est·ticos
+        N√£o podemos chamar um m√©todo que n√£o est√°tico dentro de um m√©todo est√°tico,
+        ent√£o na mesma classe n√£o se pode chamar dentro de um m√©todo est√°tico
+        outros m√©todos que n√£o sejam est√°ticos
      */
 
 }

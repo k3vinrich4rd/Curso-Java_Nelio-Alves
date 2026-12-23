@@ -1,6 +1,6 @@
 package estrturarepetitivas.fori.exercicios;
 /*
-Fazer um programa para ler um número N. Depois leia N pares de números e mostre a divisão do primeiro pelo
+Fazer um programa para ler um nÃºmero N. Depois leia N pares de nÃºmeros e mostre a divisÃ£o do primeiro pelo
 segundo. Se o denominador for igual a zero, mostrar a mensagem "divisao impossivel".
  */
 import java.util.Scanner;
@@ -14,7 +14,7 @@ public class Exercicio4 {
             int denominador = input.nextInt();
 
             if (denominador == 0) {
-                System.out.println("Divisão impossivel");
+                System.out.println("DivisÃ£o impossivel");
             } else {
                 double div = (double) numerador / denominador;
                 System.out.println(div);

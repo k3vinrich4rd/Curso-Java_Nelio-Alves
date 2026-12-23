@@ -4,15 +4,15 @@ import java.util.InputMismatchException;
 import java.util.Scanner;
 
 /*
-Você deve fazer um programa que leia um valor qualquer e apresente uma mensagem dizendo em qual dos
-seguintes intervalos ([0,25], (25,50], (50,75], (75,100]) este valor se encontra. Obviamente se o valor não estiver em
-nenhum destes intervalos, deverá ser impressa a mensagem Fora de intervalo.
+VocÃª deve fazer um programa que leia um valor qualquer e apresente uma mensagem dizendo em qual dos
+seguintes intervalos ([0,25], (25,50], (50,75], (75,100]) este valor se encontra. Obviamente se o valor nÃ£o estiver em
+nenhum destes intervalos, deverÃ¡ ser impressa a mensagem Fora de intervalo.
 */
 public class Exercicio6 {
     public static void main(String[] args) {
         // Usando try-with-resources para garantir que o Scanner seja fechado automaticamente
         try (Scanner input = new Scanner(System.in)) {
-            System.out.print("Digite um número: ");
+            System.out.print("Digite um nÃºmero: ");
             double numero = input.nextDouble();
 
             if (numero < 0.0 || numero > 100.0) {
@@ -27,7 +27,7 @@ public class Exercicio6 {
                 System.out.println("Intervalo (75,100]");
             }
         } catch (InputMismatchException e) {
-            System.out.println("Entrada inválida. Por favor, insira um número válido.");
+            System.out.println("Entrada invÃ¡lida. Por favor, insira um nÃºmero vÃ¡lido.");
         }
     }
 }

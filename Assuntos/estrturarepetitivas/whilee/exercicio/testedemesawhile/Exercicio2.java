@@ -4,7 +4,7 @@ public class Exercicio2 {
     public static void main(String[] args){
         int x = 2;
         int y = 10;
-        System.out.println("Ol·");
+        System.out.println("Ol√°");
         while (x< y){
             System.out.println(x + " - " + y);
             x *= 2;

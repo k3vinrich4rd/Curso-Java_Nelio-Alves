@@ -2,9 +2,9 @@ package poo.exerciciodefixacao;
 
 public class Account {
 
-    private int number; // N˙mero da conta
+    private int number; // N√∫mero da conta
 
-    private String holder; //Propriet·rio(a)
+    private String holder; //Propriet√°rio(a)
 
     private double balance; // Saldo em conta
 
@@ -19,12 +19,12 @@ public class Account {
         this.holder = holder;
         deposit(initialDeposit);
         /*
-        Para evitar mudanÁas duplas, pois se a regra de negÛcio mudar, o construtor fica intacto
-        e sÛ ser· necess·rio mudar o mÈtodo de depÛsito inicial, pois n„o estamos informando o valor do saldo,
-        mas sim de depÛsito inicial (pois a conta nova tem um saldo zero
+        Para evitar mudan√ßas duplas, pois se a regra de neg√≥cio mudar, o construtor fica intacto
+        e s√≥ ser√° necess√°rio mudar o m√©todo de dep√≥sito inicial, pois n√£o estamos informando o valor do saldo,
+        mas sim de dep√≥sito inicial (pois a conta nova tem um saldo zero
 
-       Isso tambÈm È um caso de encapsulamento, pois estamos encapsulando a regra de negÛcio no mÈtodo
-       protegendo somente um ponto de alteraÁ„o
+       Isso tamb√©m √© um caso de encapsulamento, pois estamos encapsulando a regra de neg√≥cio no m√©todo
+       protegendo somente um ponto de altera√ß√£o
          */
     }
 
@@ -58,7 +58,7 @@ public class Account {
     }
 
     public void withDraw(double amount) { //Saque
-        balance -= amount + 5.0; // A quantia a ser sacada mais 5 (Que È o valor da taxa)
+        balance -= amount + 5.0; // A quantia a ser sacada mais 5 (Que √© o valor da taxa)
         // or this.balance
     }
 }

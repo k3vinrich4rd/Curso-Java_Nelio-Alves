@@ -6,11 +6,11 @@ public class Employee {
     public double grossSalary;
     public double tax;
 
-    public double netSalary() { //Sal·rio liquido
+    public double netSalary() { //Sal√°rio liquido
         return grossSalary - tax;
     }
 
-    public void increaseSalary(double porcentagem) { // Aumentar sal·rio
+    public void increaseSalary(double porcentagem) { // Aumentar sal√°rio
         this.grossSalary += grossSalary * porcentagem / 100.0;
         // grossSalary  = grossSalary + grossSalary  *
     }
@@ -21,9 +21,9 @@ public class Employee {
     }
 
 /*
-O This nos da possibilidade de referenciar o atributo recebendo as implementaÁıes j· feitas nele,
-com as novas implementaÁıes que podemos fazer no decorrer do programa.
-    Ficando nesse da aplicaÁ„o como: Salario Bruto - taxa + aumento salarial
+O This nos da possibilidade de referenciar o atributo recebendo as implementa√ß√µes j√° feitas nele,
+com as novas implementa√ß√µes que podemos fazer no decorrer do programa.
+    Ficando nesse da aplica√ß√£o como: Salario Bruto - taxa + aumento salarial
  */
 
 }

@@ -2,7 +2,7 @@ package estruturacondicional.exercicios;
 
 import java.util.Scanner;
 /*
-Fazer um programa para ler um número inteiro, e depois dizer se este número é negativo ou não.
+Fazer um programa para ler um nÃºmero inteiro, e depois dizer se este nÃºmero Ã© negativo ou nÃ£o.
  */
 public class Exercicio1 {
     public static void main(String[] args) {

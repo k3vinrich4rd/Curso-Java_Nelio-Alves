@@ -2,7 +2,7 @@ package comportamentodememoriaarrayslistas.vetores.exercicios.exercicio1;
 
 import java.util.Scanner;
 
-public class Negatives { //Números não negativos
+public class Negatives { //NÃºmeros nÃ£o negativos
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.print("Enter how many numbers you are going to enter: ");
@@ -11,7 +11,7 @@ public class Negatives { //Números não negativos
         int[] numbers = new int[n];
 
         for (int i = 0; i < numbers.length; i++) {
-            System.out.print("\nEnter " + (i + 1) + "º number: ");
+            System.out.print("\nEnter " + (i + 1) + "Âº number: ");
             numbers[i] = input.nextInt();
         }
 

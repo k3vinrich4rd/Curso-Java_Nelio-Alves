@@ -3,7 +3,7 @@ package exerciciosbasicos;
 import java.util.Scanner;
 
 /*
-10 - Crie um algoritmo que leia o primeiro nome do usu·rio e escreva uma saudaÁ„o para ele.
+10 - Crie um algoritmo que leia o primeiro nome do usu√°rio e escreva uma sauda√ß√£o para ele.
  */
 public class Exercicio10 {
     public static void main(String[] args) {

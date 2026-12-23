@@ -11,7 +11,7 @@ public class AveragePairs {
         int[] numbers = new int[n];
 
         for (int i = 0; i < numbers.length; i++) {
-            System.out.print("Enter " + (i + 1) + "บ number: ");
+            System.out.print("Enter " + (i + 1) + "ยบ number: ");
             numbers[i] = input.nextInt();
         }
 

@@ -14,22 +14,22 @@ public class CalculosDataHora {
         Instant d06 = Instant.parse("2022-11-21T01:30:26Z");
 
         LocalDate passWeekLocalDate = d04.minusDays(7); //minus (menos) subtrai dias
-        LocalDate nextWeekLocalDate = d04.plusDays(7); // plus (soma) adiÁ„o de dias
+        LocalDate nextWeekLocalDate = d04.plusDays(7); // plus (soma) adi√ß√£o de dias
 
         System.out.println("passWeekLocalDate = " + passWeekLocalDate);
         System.out.println("nextWeekLocalDate = " + nextWeekLocalDate);
         System.out.println();
 
         LocalDateTime passWeekLocalDateTime = d05.minusDays(7); //minus (menos) subtrai dias
-        // (Quando se trata de LocalDatTime, tambÈm podemos adicionar outra medida de hor·rio
-        LocalDateTime nextWeekLocalDateTime = d05.plusDays(7); // plus (soma) adiÁ„o de dias
+        // (Quando se trata de LocalDatTime, tamb√©m podemos adicionar outra medida de hor√°rio
+        LocalDateTime nextWeekLocalDateTime = d05.plusDays(7); // plus (soma) adi√ß√£o de dias
 
         System.out.println("passWeekLocalDateTime = " + passWeekLocalDateTime);
         System.out.println("nextWeekLocalDateTime = " + nextWeekLocalDateTime);
         System.out.println();
 
-        Instant passWeekInstant = d06.minus(7, ChronoUnit.DAYS); //… necess·rio usar um tipo Enum
-        //Para fazer a subtraÁ„o de dias com um objeto Instant
+        Instant passWeekInstant = d06.minus(7, ChronoUnit.DAYS); //√â necess√°rio usar um tipo Enum
+        //Para fazer a subtra√ß√£o de dias com um objeto Instant
         Instant nextWeekInstant = d06.plus(7, ChronoUnit.DAYS);
 
         System.out.println();
@@ -37,16 +37,16 @@ public class CalculosDataHora {
         System.out.println("nextWeekInstant " + nextWeekInstant);
 
         System.out.print("----------------------------------------");
-        //Para calcular a duraÁ„o (N„o È possÌvel fazer esse calculo com LocalDate
-        //… necess·rio converter antes, para converter:
+        //Para calcular a dura√ß√£o (N√£o √© poss√≠vel fazer esse calculo com LocalDate
+        //√â necess√°rio converter antes, para converter:
         Duration t1 = Duration.between(passWeekLocalDate.atTime(0, 0), d04.atTime(0, 0));
         System.out.println("\nt1 days = " + t1.toDays());
-        //Outra forma de convers„o
+        //Outra forma de convers√£o
         Duration _t1 = Duration.between(passWeekLocalDate.atStartOfDay(), d04.atStartOfDay());
         System.out.println("t1 days = " + _t1.toDays());
 
         System.out.println("----------------------------------------");
-        //Sem Convers„o
+        //Sem Convers√£o
         Duration t2 = Duration.between(passWeekLocalDateTime, d05);
         System.out.println("t2 days = " + t2.toDays());
 

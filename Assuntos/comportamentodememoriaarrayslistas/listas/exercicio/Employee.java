@@ -46,7 +46,7 @@ public class Employee {
 
     }
 
-    @Override //  Ajuda a não errar (caso você escrever errado)
+    @Override //  Ajuda a nÃ£o errar (caso vocÃª escrever errado)
     public String toString() {
         return id + ", " + name + ", " + String.format("%.2f", salary);
 

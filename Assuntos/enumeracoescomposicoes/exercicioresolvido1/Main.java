@@ -12,14 +12,14 @@ public class Main {
 
         Scanner input = new Scanner(System.in);
         SimpleDateFormat sdf = new SimpleDateFormat("dd/MM/yyyy"); // Para receber o formatado de data
-        //Digitado pelo usuário
+        //Digitado pelo usuÃ¡rio
 
         System.out.print("Enter department's name: "); // Digite o nome do departamento
         String departmentName = input.nextLine();
         System.out.println("Enter worker data: "); // Insira os dados do trabalhador:
         System.out.print("Name: ");
         String workerName = input.nextLine();
-        System.out.print("Level: "); //Nível
+        System.out.print("Level: "); //NÃ­vel
         String workerLevel = input.nextLine();
         System.out.print("Base salary: "); //Base salarial
         double baseSalary = input.nextDouble();
@@ -37,7 +37,7 @@ public class Main {
             Date contractDate = sdf.parse(input.next());
             System.out.print("Value per hour: "); // Valor por hora
             double valuePerHour = input.nextDouble();
-            System.out.print("Duration (hours): "); //Duração
+            System.out.print("Duration (hours): "); //DuraÃ§Ã£o
             int hours = input.nextInt();
 
             HourContract contract = new HourContract(contractDate, valuePerHour, hours);
@@ -46,7 +46,7 @@ public class Main {
         System.out.print("\nEnter month and year to calculate income (MM/YYYY): "); //Enter month and year to calculate income
         String montAndYear = input.next();
         int month = Integer.parseInt(montAndYear.substring(0, 2));
-        int year = Integer.parseInt(montAndYear.substring(3)); // Do indice três 'pra ferente'
+        int year = Integer.parseInt(montAndYear.substring(3)); // Do indice trÃªs 'pra ferente'
         System.out.println("Name: " + worker.getName()); // Nome
         System.out.println("Department: " + worker.getDepartment().getName()); //Departamento
         System.out.println("Income for  " + montAndYear + ": " + String.format("%.2f", worker.income(year, month)));

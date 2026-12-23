@@ -4,22 +4,22 @@ import java.util.InputMismatchException;
 import java.util.Scanner;
 
 public class Exercicio2 {/*
-Fazer um programa para ler um número inteiro e dizer se este número é par ou ímpar.
+Fazer um programa para ler um nÃºmero inteiro e dizer se este nÃºmero Ã© par ou Ã­mpar.
  */
 
     public static void main(String[] args) {
         // Usando try-with-resources para garantir que o Scanner seja fechado automaticamente
         try (Scanner input = new Scanner(System.in)) {
-            System.out.print("Digite um número inteiro: ");
+            System.out.print("Digite um nÃºmero inteiro: ");
             int numero = input.nextInt();
 
             if (numero % 2 == 0) {
                 System.out.println("PAR");
             } else {
-                System.out.println("ÍMPAR");
+                System.out.println("ÃMPAR");
             }
         } catch (InputMismatchException e) {
-            System.out.println("Entrada inválida. Por favor, insira um número inteiro.");
+            System.out.println("Entrada invÃ¡lida. Por favor, insira um nÃºmero inteiro.");
         }
     }
 }

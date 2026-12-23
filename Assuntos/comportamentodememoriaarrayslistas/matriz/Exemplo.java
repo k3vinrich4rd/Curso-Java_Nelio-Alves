@@ -10,14 +10,14 @@ public class Exemplo {
         //Maneira de instanciar
         int[][] numbers = new int[n][n];
 
-        //Para ler uma matriz È necess·rio fazer dois for
+        //Para ler uma matriz √© necess√°rio fazer dois for
         for (int i = 0; i < numbers.length; i++) { //Para linha
             for (int j = 0; j < numbers[i].length; j++) { // Para coluna
                 numbers[i][j] = input.nextInt();
             }
         }
 
-        //Os elementos da diagonal sempre v„o ter o valor da linha e coluna iguais
+        //Os elementos da diagonal sempre v√£o ter o valor da linha e coluna iguais
         System.out.println("Main diagonal:");
         for (int i = 0; i < numbers.length; i++) {
             System.out.print(numbers[i][i] + " ");

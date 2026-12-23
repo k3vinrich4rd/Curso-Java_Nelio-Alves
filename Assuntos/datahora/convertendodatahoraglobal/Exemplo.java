@@ -12,7 +12,7 @@ public class Exemplo {
         LocalDateTime d05 = LocalDateTime.parse("2022-11-20T01:30:26");
         Instant d06 = Instant.parse("2022-07-20T01:30:26Z");
 
-        //Para converter o instant para data local considerando o fuso horário do meu pc
+        //Para converter o instant para data local considerando o fuso horÃ¡rio do meu pc
         LocalDate r1 = LocalDate.ofInstant(d06, ZoneId.systemDefault());
         LocalDate r2 = LocalDate.ofInstant(d06, ZoneId.of("Portugal"));
 
@@ -25,7 +25,7 @@ public class Exemplo {
         System.out.println("r4 = " + r4);
 
         System.out.println("d04 dia = " + d04.getDayOfMonth());
-        System.out.println("d04 mês = " + d04.getMonthValue());
+        System.out.println("d04 mÃªs = " + d04.getMonthValue());
         System.out.println("d04 ano = " + d04.getYear());
         System.out.println("d04 dia = " + d04.getYear());
         System.out.println("d05 hora = " + d05.getHour());

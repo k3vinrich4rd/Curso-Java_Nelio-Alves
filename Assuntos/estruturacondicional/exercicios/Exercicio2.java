@@ -2,14 +2,14 @@ package estruturacondicional.exercicios;
 
 import java.util.Scanner;
 /*
-Fazer um programa para ler um número inteiro e dizer se este número é par ou ímpar.
+Fazer um programa para ler um nÃºmero inteiro e dizer se este nÃºmero Ã© par ou Ã­mpar.
  */
 public class Exercicio2 {
     public static void main (String [] args){
         Scanner input = new Scanner(System.in);
         int number = input.nextInt();
 
-        if (number % 2 == 0){ // Se o resto da divisão for igual a 0 é par
+        if (number % 2 == 0){ // Se o resto da divisÃ£o for igual a 0 Ã© par
             System.out.println("PAIR");
         }else {
             System.out.println("ODD");

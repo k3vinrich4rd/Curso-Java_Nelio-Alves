@@ -12,7 +12,7 @@ public class FuncoesMatematicasJavas {
         System.out.println("Raiz quadrada de " + y + " = " + B);
         System.out.println("Raiz quadrada de  25 = " + C);
 
-        A = Math.pow(x, y); //pow == potenciação
+        A = Math.pow(x, y); //pow == potenciaÃ§Ã£o
         B = Math.pow(x, 2.0);
         C = Math.pow(5.0, 2.0);
         System.out.println(x + " elevado a " + y + " = " + A);

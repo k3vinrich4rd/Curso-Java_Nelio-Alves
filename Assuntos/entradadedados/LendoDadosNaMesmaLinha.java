@@ -6,7 +6,7 @@ public class LendoDadosNaMesmaLinha {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.print("Informe os dados: ");
-        String nome = input.next(); // os dados que ser„o informados
+        String nome = input.next(); // os dados que ser√£o informados
         int idade = input.nextInt(); // tem que estar logo abaixo do sout
         double altura = input.nextDouble();
         input.close(); // sempre fechar com o input close

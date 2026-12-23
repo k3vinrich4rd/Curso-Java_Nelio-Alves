@@ -20,7 +20,7 @@ public class Exemplo3Product {
     public Exemplo3Product(String name, double price) {
         this.name = name;
         this.price = price;
-        //A linguagem java por padr„o inicia n˙meros de objetos e arrays como zero por padr„o
+        //A linguagem java por padr√£o inicia n√∫meros de objetos e arrays como zero por padr√£o
     }
 
     public String getName() {
@@ -52,12 +52,12 @@ public class Exemplo3Product {
     }
 
     public void addProducts(int quantity) {
-        this.quantity += quantity; //Para somar produtos novos a uma quantidade j· existente no estoque
+        this.quantity += quantity; //Para somar produtos novos a uma quantidade j√° existente no estoque
 
     }
 
     public void removeProducts(int quantity) {
-        this.quantity -= quantity; //Para remover produtos novos a uma quantidade j· existente no estoque
+        this.quantity -= quantity; //Para remover produtos novos a uma quantidade j√° existente no estoque
     }
 
     public String toString() {

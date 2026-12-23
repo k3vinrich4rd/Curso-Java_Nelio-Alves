@@ -11,9 +11,9 @@ public class Main {
 
         for (int i = 0; i < averageProductPrices.length; i++) {
             input.nextLine();
-            System.out.print("Enter name " + (i + 1) + "บ product: ");
+            System.out.print("Enter name " + (i + 1) + "ยบ product: ");
             String nameProduct = input.nextLine();
-            System.out.print("Enter price " + (i + 1) + "บ product: ");
+            System.out.print("Enter price " + (i + 1) + "ยบ product: ");
             double priceProduct = input.nextDouble();
             averageProductPrices[i] = new Product(nameProduct, priceProduct);
         }

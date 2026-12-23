@@ -12,7 +12,7 @@ public class Exemplo1 {
         double[] heightOfPeople = new double[n];
 
         for (int i = 0; i < n; i++) {
-            System.out.print("Enter " + (i + 1) + "บ height value: ");
+            System.out.print("Enter " + (i + 1) + "ยบ height value: ");
             heightOfPeople[i] = input.nextDouble();
         }
 

@@ -12,9 +12,9 @@ public class PeopleData {
         char[] genres = new char[n];
 
         for (int i = 0; i < n; i++) {
-            System.out.print("Height of " + (i + 1) + "บ people: ");
+            System.out.print("Height of " + (i + 1) + "ยบ people: ");
             height[i] = input.nextDouble();
-            System.out.print("Gender of " + (i + 1) + "บ people: ");
+            System.out.print("Gender of " + (i + 1) + "ยบ people: ");
             genres[i] = input.next().charAt(0);
         }
 

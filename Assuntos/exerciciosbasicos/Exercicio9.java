@@ -3,8 +3,8 @@ package exerciciosbasicos;
 import java.util.Scanner;
 
 /*
-9 - Crie um algoritmo que leia as vari·veis inteiras x e y e troque o valor destas vari·veis.
-    Isto È, x deve ficar com o valor de y e y deve ficar com o valor de x.
+9 - Crie um algoritmo que leia as vari√°veis inteiras x e y e troque o valor destas vari√°veis.
+    Isto √©, x deve ficar com o valor de y e y deve ficar com o valor de x.
 	Mostre os valores depois da troca.
  */
 public class Exercicio9 {

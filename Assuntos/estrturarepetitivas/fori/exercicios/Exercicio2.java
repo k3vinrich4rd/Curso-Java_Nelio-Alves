@@ -1,8 +1,8 @@
 package estrturarepetitivas.fori.exercicios;
 /*
-Leia um valor inteiro N. este valor ser· a quantidade de valores inteiros X que ser„o lidos em seguida.
-Mostre quantos destes valores X est„o no intervalo [10,20] e quantos est„o fora do intervalo, mostrando
-essas informaÁıes conforme exemplo (use a palavra "in" para dentro do intervalo, e "out." para fora do intervalo).
+Leia um valor inteiro N. este valor ser√° a quantidade de valores inteiros X que ser√£o lidos em seguida.
+Mostre quantos destes valores X est√£o no intervalo [10,20] e quantos est√£o fora do intervalo, mostrando
+essas informa√ß√µes conforme exemplo (use a palavra "in" para dentro do intervalo, e "out." para fora do intervalo).
  */
 import java.util.Scanner;
 

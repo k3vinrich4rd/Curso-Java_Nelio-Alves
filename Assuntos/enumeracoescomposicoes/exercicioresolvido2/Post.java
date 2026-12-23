@@ -7,13 +7,13 @@ import java.util.List;
 
 public class Post { //Postar
 
-    //Para n„o ter uma cÛpia do objeto a cada momento da aplicaÁ„o
+    //Para n√£o ter uma c√≥pia do objeto a cada momento da aplica√ß√£o
     private static SimpleDateFormat sdf = new SimpleDateFormat("dd/MM/yyyy HH:mm:ss");
     private Date moment; //Momento
     private String title; //Titulo
-    private String content; //ContÈm
+    private String content; //Cont√©m
     private Integer likes; //Gosteis (curtidas)
-    private List<Comment> comments = new ArrayList<>(); //Lista de coment·rios
+    private List<Comment> comments = new ArrayList<>(); //Lista de coment√°rios
 
     public Post() {
 
@@ -71,7 +71,7 @@ public class Post { //Postar
     }
 
     @Override
-    public String toString() { // O objeto sb permite concatenar outras strings usando a funÁ„o append (Acrescentar no final
+    public String toString() { // O objeto sb permite concatenar outras strings usando a fun√ß√£o append (Acrescentar no final
         StringBuilder sb = new StringBuilder(); //Utilizada ao ter que montar uma String muito grande, a partir de String pequenos
         sb.append(title + "\n");
         sb.append(likes);
@@ -79,7 +79,7 @@ public class Post { //Postar
         sb.append(sdf.format(moment) + "\n");
         sb.append(content + "\n");
         sb.append("Comments:\n");
-        for (Comment comment : comments) { //Para cada coment·rio na minha lista de coment·rios
+        for (Comment comment : comments) { //Para cada coment√°rio na minha lista de coment√°rios
             sb.append(comment.getText() + "\n");
         }
         return sb.toString();

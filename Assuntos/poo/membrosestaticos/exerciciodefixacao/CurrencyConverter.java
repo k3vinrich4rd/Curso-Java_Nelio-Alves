@@ -1,8 +1,8 @@
 package poo.membrosestaticos.exerciciodefixacao;
 // conversor de moeda
 public class CurrencyConverter {
-    public static double priceDollar; //preçoDollar
-    public static double amountOfDollarsPurchased; //quantidadeDeDólaresComprados
+    public static double priceDollar; //preÃ§oDollar
+    public static double amountOfDollarsPurchased; //quantidadeDeDÃ³laresComprados
 
     public static double amountToBePaidInReais() { //ValorASerPagoEmReais
         double percentage = priceDollar * amountOfDollarsPurchased * 0.06;

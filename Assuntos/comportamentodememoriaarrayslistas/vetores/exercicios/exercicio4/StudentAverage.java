@@ -2,7 +2,7 @@ package comportamentodememoriaarrayslistas.vetores.exercicios.exercicio4;
 
 import java.util.Scanner;
 
-public class StudentAverage { //Média dos alunos
+public class StudentAverage { //MÃ©dia dos alunos
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.print("Enter the number of students: ");
@@ -12,7 +12,7 @@ public class StudentAverage { //Média dos alunos
         double[] notesStudents = new double[n];
 
         for (int i = 0; i < n; i++) {
-            System.out.println("Dados do " + (i + 1) + "º aluno: ");
+            System.out.println("Dados do " + (i + 1) + "Âº aluno: ");
             System.out.print("Nome: ");
             namesStudents[i] = input.next();
             System.out.print("Nota: ");
@@ -28,7 +28,7 @@ public class StudentAverage { //Média dos alunos
         System.out.printf("Media dos alunos: %.2f\n", mediaDasNotas);
 
 
-        System.out.println("Alunos acima da média da sala:");
+        System.out.println("Alunos acima da mÃ©dia da sala:");
         for (int i = 0; i < n; i++) {
             if (notesStudents[i] > mediaDasNotas) {
 

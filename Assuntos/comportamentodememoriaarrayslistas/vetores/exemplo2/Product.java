@@ -2,7 +2,7 @@ package comportamentodememoriaarrayslistas.vetores.exemplo2;
 
 public class Product {
     private String name; //Nome do produto
-    private double price; // Preço do produto
+    private double price; // PreÃ§o do produto
 
 
     public Product(String name, double price) {

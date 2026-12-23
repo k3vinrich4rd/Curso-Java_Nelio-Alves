@@ -1,5 +1,5 @@
 package entradadedados;
-// Funções matemáticas:
+// FunÃ§Ãµes matemÃ¡ticas:
 public class FuncoesMatematicas {
     public static void main(String[] args) {
         double x = 3;
@@ -7,17 +7,17 @@ public class FuncoesMatematicas {
         double z = 100.0;
 
         double a;
-        // Para saber a raiz quadrada de um número:
+        // Para saber a raiz quadrada de um nÃºmero:
         a = Math.sqrt(x);
         System.out.println(a);
 
         double b;
-        // Para saber a potenciação de um número:
+        // Para saber a potenciaÃ§Ã£o de um nÃºmero:
         b = Math.pow(x, y);
         System.out.println(b);
 
         double c;
-        // Para saber o valor absoluto de um número:
+        // Para saber o valor absoluto de um nÃºmero:
         c = Math.abs(y);
         System.out.println(c);
     }

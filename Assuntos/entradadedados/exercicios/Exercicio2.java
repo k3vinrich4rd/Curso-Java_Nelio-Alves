@@ -1,10 +1,10 @@
 package entradadedados.exercicios;
 
 import java.util.Scanner;
-/*Faça um programa para ler o valor do raio de um círculo, e depois mostrar o valor da área deste círculo com quatro
+/*FaÃ§a um programa para ler o valor do raio de um cÃ­rculo, e depois mostrar o valor da Ã¡rea deste cÃ­rculo com quatro
 casas decimais
 
-Fórmula da área: area = pi . raio2
+FÃ³rmula da Ã¡rea: area = pi . raio2
 Considere o valor de pi = 3.14159
 */
 public class Exercicio2 {
@@ -14,7 +14,7 @@ public class Exercicio2 {
         double pi = 3.14159;
         double area = radiusOfACircle * radiusOfACircle * pi;
 
-        System.out.printf("A área do circulo é igual a: %.4f", area);
+        System.out.printf("A Ã¡rea do circulo Ã© igual a: %.4f", area);
         input.close();
     }
 }

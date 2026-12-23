@@ -2,7 +2,7 @@ package comportamentodememoriaarrayslistas.vetores.exercicios.exercicio2;
 
 import java.util.Scanner;
 
-public class MediaSum { //Média e soma
+public class MediaSum { //MÃ©dia e soma
 
     public static void main(String[] args) {
 
@@ -13,7 +13,7 @@ public class MediaSum { //Média e soma
         double[] numbers = new double[(int) numbersAverage];
 
         for (int i = 0; i < numbers.length; i++) {
-            System.out.print("Enter " + (i + 1) + "º number: ");
+            System.out.print("Enter " + (i + 1) + "Âº number: ");
             numbers[i] = input.nextDouble();
         }
 

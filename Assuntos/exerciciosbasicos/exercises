@@ -1,100 +1,100 @@
-Exercicios de programaÁ„o java - iniciante
+Exercicios de programa√ß√£o java - iniciante
 
 1 - Crie um algoritmo que escreve o seu nome completo, colocando uma palavra em cada linha. (Feito)
-2 - Crie um algoritmo que leia um n˙mero inteiro e mostre seu sucessor. (feito)
-3 - Crie um algoritmo que leia um n˙mero inteiro e mostre seu antecessor.(feito)
-4 - Crie um algoritmo que lÍ dois n˙meros inteiros, X e Y, e mostre o resultado da multiplicaÁ„o de x por y.(feito)
-5 - Crie um algoritmo que leia uma idade de uma pessoa e calcule quantos dias essa pessoa j· viveu.(feito)
-6 - Crie um algoritmo que lÍ dois n˙meros, X e Y, e mostra o resto da divis„o entre eles.(feito)
-7 - Crie um algoritmo que lÍ o sal·rio de um funcion·rio, reajusta o sal·rio em 7% e mostra o resultado.(feito)
-8 - Crie um algoritmo que lÍ um valor real em dÛlar, e converte o valor para reais.
-	Considere que a cotaÁ„o È US$ 1 = R$ 1,82.(feito)
-9 - Crie um algoritmo que leia as vari·veis inteiras x e y e troque o valor destas vari·veis.
-    Isto È, x deve ficar com o valor de y e y deve ficar com o valor de x.(feito)
+2 - Crie um algoritmo que leia um n√∫mero inteiro e mostre seu sucessor. (feito)
+3 - Crie um algoritmo que leia um n√∫mero inteiro e mostre seu antecessor.(feito)
+4 - Crie um algoritmo que l√™ dois n√∫meros inteiros, X e Y, e mostre o resultado da multiplica√ß√£o de x por y.(feito)
+5 - Crie um algoritmo que leia uma idade de uma pessoa e calcule quantos dias essa pessoa j√° viveu.(feito)
+6 - Crie um algoritmo que l√™ dois n√∫meros, X e Y, e mostra o resto da divis√£o entre eles.(feito)
+7 - Crie um algoritmo que l√™ o sal√°rio de um funcion√°rio, reajusta o sal√°rio em 7% e mostra o resultado.(feito)
+8 - Crie um algoritmo que l√™ um valor real em d√≥lar, e converte o valor para reais.
+	Considere que a cota√ß√£o √© US$ 1 = R$ 1,82.(feito)
+9 - Crie um algoritmo que leia as vari√°veis inteiras x e y e troque o valor destas vari√°veis.
+    Isto √©, x deve ficar com o valor de y e y deve ficar com o valor de x.(feito)
 	Mostre os valores depois da troca.
-10 - Crie um algoritmo que leia o primeiro nome do usu·rio e escreva uma saudaÁ„o para ele.(feito)
-11 - Crie um algoritmo que leia uma frase do usu·rio e escreva na tela exatamente o que o usu·rio digitar.(feito)
-12 - Crie um algoritmo que solicite o nome, o endereÁo e o telefone do usu·rio e depois mostra os dados digitados em uma ˙nica linha.(feito)
+10 - Crie um algoritmo que leia o primeiro nome do usu√°rio e escreva uma sauda√ß√£o para ele.(feito)
+11 - Crie um algoritmo que leia uma frase do usu√°rio e escreva na tela exatamente o que o usu√°rio digitar.(feito)
+12 - Crie um algoritmo que solicite o nome, o endere√ßo e o telefone do usu√°rio e depois mostra os dados digitados em uma √∫nica linha.(feito)
 
 
-Comandos de Decis„o
+Comandos de Decis√£o
 
-13 - Crie um algoritmo que leia um n˙mero do usu·rio e informe se e o n˙mero È positivo ou negativo. (feito)
-14 - Crie um algoritmo que leia dois valores (x e y) e informe se eles s„o iguais.(feito)
+13 - Crie um algoritmo que leia um n√∫mero do usu√°rio e informe se e o n√∫mero √© positivo ou negativo. (feito)
+14 - Crie um algoritmo que leia dois valores (x e y) e informe se eles s√£o iguais.(feito)
 15 - Crie um algoritmo que leia dois valores (x e y) e informe qual o maior valor.(feito)
-16 - Crie um algoritmo que leia um n˙mero do usu·rio e informe se e o n˙mero È par ou Ìmpar.(feito)
+16 - Crie um algoritmo que leia um n√∫mero do usu√°rio e informe se e o n√∫mero √© par ou √≠mpar.(feito)
 17 - Escreva um algoritmo que leia uma letra que represente o sexo de uma pessoa (M para Masculino e F para feminino).
 	 Se for masculino, mostra a mensagem ?Seja bem-vindo, Senhor!?, se for feminino, mostra a mensagem ?Seja bem-vinda, Senhora!?.(feito)
 18 - Crie um algoritmo que leia dois valores (x e y) representando um intervalo.
 	 Em seguida, leia um novo valor (z) e verifique se z pertence ao intervalo [x, y].(feito)
-19 - Crie um algoritmo que receba do usu·rio um n˙mero qualquer e verifique se esse È m˙ltiplo de 5.
-20 - Crie um algoritmo que, dada uma temperatura em graus cÈlsius, exiba uma mensagem informando o tipo do clima, de acordo com as seguintes condiÁıes:
-	 se a temperatura estiver atÈ 18 graus, o clima È frio;
-	 se a temperatura estiver entre 19 e 23 graus, o clima È agrad·vel;
-	 se a temperatura estiver entre 24 e 35 graus, o clima È quente;
-	 se a temperatura estiver acima de 35 graus, o clima È muito quente.
-21 - Construa um algoritmo que leia do usu·rio o sal·rio e exiba uma mensagem de acordo com as seguintes condiÁıes:
-	 se o sal·rio for atÈ R$ 645, escreva a mensagem ?AtÈ 1 sal·rio mÌnimo;
-	 se o sal·rio for acima de R$ 645 e atÈ R$ 1935, escreva a mensagem ?AtÈ 3 sal·rios mÌnimos?;
-	 se for acima de R$ 1935 e abaixo de R$ 3225, escreva a mensagem ?AtÈ 5 sal·rios mÌnimos?;
-	 se for acima de R$ 3225, escreva a mensagem ?Acima de 5 sal·rios mÌnimos?.
-22 - Escreva um algoritmo que leia um n˙mero inteiro (de 1 a 7) representando o dia da semana e informe o nome do dia correspondente.
-23 - Escreva um algoritmo que leia dois n˙meros e apresente um menu com 4 opÁıes:
-		1) Somar os n˙meros;
-		2) Subtrair os n˙meros;
-		3) Multiplicar os n˙meros;
-		4) Dividir os n˙meros.
-	 Leia a opÁ„o do usu·rio e execute a operaÁ„o e apresente o resultado.
-	 Caso a opÁ„o digitada seja inv·lida, apresente a mensagem de ?OpÁ„o inv·lida? para o usu·rio.
+19 - Crie um algoritmo que receba do usu√°rio um n√∫mero qualquer e verifique se esse √© m√∫ltiplo de 5.
+20 - Crie um algoritmo que, dada uma temperatura em graus c√©lsius, exiba uma mensagem informando o tipo do clima, de acordo com as seguintes condi√ß√µes:
+	 se a temperatura estiver at√© 18 graus, o clima √© frio;
+	 se a temperatura estiver entre 19 e 23 graus, o clima √© agrad√°vel;
+	 se a temperatura estiver entre 24 e 35 graus, o clima √© quente;
+	 se a temperatura estiver acima de 35 graus, o clima √© muito quente.
+21 - Construa um algoritmo que leia do usu√°rio o sal√°rio e exiba uma mensagem de acordo com as seguintes condi√ß√µes:
+	 se o sal√°rio for at√© R$ 645, escreva a mensagem ?At√© 1 sal√°rio m√≠nimo;
+	 se o sal√°rio for acima de R$ 645 e at√© R$ 1935, escreva a mensagem ?At√© 3 sal√°rios m√≠nimos?;
+	 se for acima de R$ 1935 e abaixo de R$ 3225, escreva a mensagem ?At√© 5 sal√°rios m√≠nimos?;
+	 se for acima de R$ 3225, escreva a mensagem ?Acima de 5 sal√°rios m√≠nimos?.
+22 - Escreva um algoritmo que leia um n√∫mero inteiro (de 1 a 7) representando o dia da semana e informe o nome do dia correspondente.
+23 - Escreva um algoritmo que leia dois n√∫meros e apresente um menu com 4 op√ß√µes:
+		1) Somar os n√∫meros;
+		2) Subtrair os n√∫meros;
+		3) Multiplicar os n√∫meros;
+		4) Dividir os n√∫meros.
+	 Leia a op√ß√£o do usu√°rio e execute a opera√ß√£o e apresente o resultado.
+	 Caso a op√ß√£o digitada seja inv√°lida, apresente a mensagem de ?Op√ß√£o inv√°lida? para o usu√°rio.
 
-Comandos de RepetiÁ„o
+Comandos de Repeti√ß√£o
 
-24 - Escreva um algoritmo que exiba 20 vezes a mensagem ?Eu gosto de estudar Algoritmos!?. Utilize o comando de repetiÁ„o Enquanto (While).
-25 - Escreva um algoritmo que exiba 20 vezes a mensagem ?Eu gosto de estudar Algoritmos!?. Utilize o comando de repetiÁ„o Repita (Do...While).
-26 - Escreva um algoritmo que exiba 20 vezes a mensagem ?Eu gosto de estudar Algoritmos!?. Utilize o comando de repetiÁ„o Para (For).
-27 - Escreva um algoritmo que calcule a soma dos n˙meros de 1 a 15. Utilize o comando de repetiÁ„o Enquanto (While).
-28 - Escreva um algoritmo que calcule a soma dos n˙meros de 1 a 15. Utilize o comando de repetiÁ„o Repita (Do...While).
-29 - Escreva um algoritmo que calcule a soma dos n˙meros de 1 a 15. Utilize o comando de repetiÁ„o Para (For).
-30 - Escreva um algoritmo que leia 10 n˙meros do usu·rio e calcule a soma desses n˙meros. Utilize o comando de repetiÁ„o Enquanto (While)
-31 - Escreva um algoritmo que leia 10 n˙meros do usu·rio e calcule a soma desses n˙meros. Utilize o comando de repetiÁ„o Para (For).
-32 - Escreva um algoritmo que leia 15 n˙meros do usu·rio. Ao final exiba a mÈdia dos 15 n˙meros. Utilize o comando de repetiÁ„o Para (For).
+24 - Escreva um algoritmo que exiba 20 vezes a mensagem ?Eu gosto de estudar Algoritmos!?. Utilize o comando de repeti√ß√£o Enquanto (While).
+25 - Escreva um algoritmo que exiba 20 vezes a mensagem ?Eu gosto de estudar Algoritmos!?. Utilize o comando de repeti√ß√£o Repita (Do...While).
+26 - Escreva um algoritmo que exiba 20 vezes a mensagem ?Eu gosto de estudar Algoritmos!?. Utilize o comando de repeti√ß√£o Para (For).
+27 - Escreva um algoritmo que calcule a soma dos n√∫meros de 1 a 15. Utilize o comando de repeti√ß√£o Enquanto (While).
+28 - Escreva um algoritmo que calcule a soma dos n√∫meros de 1 a 15. Utilize o comando de repeti√ß√£o Repita (Do...While).
+29 - Escreva um algoritmo que calcule a soma dos n√∫meros de 1 a 15. Utilize o comando de repeti√ß√£o Para (For).
+30 - Escreva um algoritmo que leia 10 n√∫meros do usu√°rio e calcule a soma desses n√∫meros. Utilize o comando de repeti√ß√£o Enquanto (While)
+31 - Escreva um algoritmo que leia 10 n√∫meros do usu√°rio e calcule a soma desses n√∫meros. Utilize o comando de repeti√ß√£o Para (For).
+32 - Escreva um algoritmo que leia 15 n√∫meros do usu√°rio. Ao final exiba a m√©dia dos 15 n√∫meros. Utilize o comando de repeti√ß√£o Para (For).
 33 - Escreva um algoritmo que leia o nome e a idade de 10 pessoas e exiba: o nome e a idade da pessoa mais nova.
-34 - Escreva um algoritmo que leia 20 n˙meros do usu·rio e exiba quantos n˙meros s„o maiores do que 8.
-35 - Escreva um algoritmo que leia 20 n˙meros do usu·rio e exiba quantos n˙meros s„o pares.
-36 - Escreva um algoritmo que leia um n˙mero qualquer do usu·rio e escreva os Ìmpares existentes entre 1 e o n˙mero informado pelo usu·rio.
+34 - Escreva um algoritmo que leia 20 n√∫meros do usu√°rio e exiba quantos n√∫meros s√£o maiores do que 8.
+35 - Escreva um algoritmo que leia 20 n√∫meros do usu√°rio e exiba quantos n√∫meros s√£o pares.
+36 - Escreva um algoritmo que leia um n√∫mero qualquer do usu√°rio e escreva os √≠mpares existentes entre 1 e o n√∫mero informado pelo usu√°rio.
 37 - Escreva um algoritmo que leia o ano de nascimento de uma pessoa e apresente uma linha do tempo,
-	 mostrando cada ano de vida da pessoa e quantos anos ela tinha em cada ano atÈ o ano atual.
-38 - Escreva um algoritmo que leia a quantidade de funcion·rios em uma empresa e, para cada funcion·rio leia seu nome e seu tempo de serviÁo (em meses).
-	 Se o funcion·rio possuir mais de 12 meses na empresa, escreva a mensagem ? tem direito a fÈrias?.
-	 Caso contr·rio, escreva a mensagem ? n„o tem direito a fÈrias?.
-	 Ao final, exiba quantos funcion·rios possuem direito a fÈrias e quantos n„o possuem.
-39 - Escreva um algoritmo que leia uma sequÍncia de n˙meros do usu·rio e realize a soma desses n˙meros.
-	 Encerre a execuÁ„o quando um n˙mero negativo for digitado.
+	 mostrando cada ano de vida da pessoa e quantos anos ela tinha em cada ano at√© o ano atual.
+38 - Escreva um algoritmo que leia a quantidade de funcion√°rios em uma empresa e, para cada funcion√°rio leia seu nome e seu tempo de servi√ßo (em meses).
+	 Se o funcion√°rio possuir mais de 12 meses na empresa, escreva a mensagem ? tem direito a f√©rias?.
+	 Caso contr√°rio, escreva a mensagem ? n√£o tem direito a f√©rias?.
+	 Ao final, exiba quantos funcion√°rios possuem direito a f√©rias e quantos n√£o possuem.
+39 - Escreva um algoritmo que leia uma sequ√™ncia de n√∫meros do usu√°rio e realize a soma desses n√∫meros.
+	 Encerre a execu√ß√£o quando um n√∫mero negativo for digitado.
 40 - Escreva um algoritmo que simule o funcionamento de um caixa de supermercado.
-	 O seu algoritmo deve receber do a informaÁ„o de quantos produtos o cliente comprou e, para cada produto, dever· ler o seu preÁo.
-	 Ao final, dever· informar quanto o cliente deve pagar pelas compras.
-41 - Escreva um algoritmo que simule um jogo de adivinhaÁ„o com a pergunta ?O que È, o que È? Quanto mais se tira, mais a gente tem??.
-	 O seu algoritmo deve encerrar apenas quando o usu·rio informar a resposta correta.
-42 - Escreva um algoritmo que calcule o Ìndice de massa corporal (IMC) de v·rias pessoas. O IMC È calculado pela fÛrmula: IMC = peso / (altura *altura).
+	 O seu algoritmo deve receber do a informa√ß√£o de quantos produtos o cliente comprou e, para cada produto, dever√° ler o seu pre√ßo.
+	 Ao final, dever√° informar quanto o cliente deve pagar pelas compras.
+41 - Escreva um algoritmo que simule um jogo de adivinha√ß√£o com a pergunta ?O que √©, o que √©? Quanto mais se tira, mais a gente tem??.
+	 O seu algoritmo deve encerrar apenas quando o usu√°rio informar a resposta correta.
+42 - Escreva um algoritmo que calcule o √≠ndice de massa corporal (IMC) de v√°rias pessoas. O IMC √© calculado pela f√≥rmula: IMC = peso / (altura *altura).
 	 Seu programa deve encerrar apenas se um valor menor ou igual a 0 for digitado para peso ou para altura.
 43 - Escreva um algoritmo que leia a quantidade de alunos em uma turma.
-     Em seguida, para cada aluno, leia a informaÁ„o de suas 2 notas, calcule a mÈdia e informe se o aluno est· aprovado ou reprovado.
-     O aluno est· aprovado apenas se a sua mÈdia for maio ou igual a 6.
-44 - Uma loja de animais vende gatos e cachorros. Escreva um algoritmo que leia a quantidade de animais da loja e, para cada animal, leia a informaÁ„o do tipo do animal (se È gato ou cachorro).
-     Ao final, exiba a quantidade de animais que s„o gatos e a quantidade de animais que s„o cachorros existentes na loja.
-45 - Crie um algoritmo, utilizando0020laÁos de repetiÁ„o aninhados, que exiba na tela a tabuada de multiplicaÁ„o dos n˙meros de 1 a 9.
+     Em seguida, para cada aluno, leia a informa√ß√£o de suas 2 notas, calcule a m√©dia e informe se o aluno est√° aprovado ou reprovado.
+     O aluno est√° aprovado apenas se a sua m√©dia for maio ou igual a 6.
+44 - Uma loja de animais vende gatos e cachorros. Escreva um algoritmo que leia a quantidade de animais da loja e, para cada animal, leia a informa√ß√£o do tipo do animal (se √© gato ou cachorro).
+     Ao final, exiba a quantidade de animais que s√£o gatos e a quantidade de animais que s√£o cachorros existentes na loja.
+45 - Crie um algoritmo, utilizando0020la√ßos de repeti√ß√£o aninhados, que exiba na tela a tabuada de multiplica√ß√£o dos n√∫meros de 1 a 9.
 46 - Crie um algoritmo que simule o funcionamento de um caixa de supermercado.
-	 O caixa fica aberto atÈ o fim do expediente e pode processar a compra de v·rios clientes.
-	 Cada cliente pode comprar v·rios itens.
-	 Ao ler cada item deve ser exibida uma mensagem para o operador do caixa perguntando se h· mais itens a serem processados.
+	 O caixa fica aberto at√© o fim do expediente e pode processar a compra de v√°rios clientes.
+	 Cada cliente pode comprar v√°rios itens.
+	 Ao ler cada item deve ser exibida uma mensagem para o operador do caixa perguntando se h√° mais itens a serem processados.
 	 Ao final, exiba quanto a compra custou ao cliente.
-	 E ent„o solicite do operador do caixa a informaÁ„o se deseja fechar o caixa.
-	 Encerre o algoritmo quando o usu·rio informar que deseja fechar o caixa.
-47 - Uma escola possui um determinado n˙mero de turmas.
+	 E ent√£o solicite do operador do caixa a informa√ß√£o se deseja fechar o caixa.
+	 Encerre o algoritmo quando o usu√°rio informar que deseja fechar o caixa.
+47 - Uma escola possui um determinado n√∫mero de turmas.
 	 Crie um algoritmo que leia a quantidade de turmas existentes na escola.
-	 Para cada turma, leia a quantidade de alunos e, para cada aluno, leia a sua mÈdia no semestre.
-	 Informe a mÈdia de cada uma das turmas.
-48 - Uma escola possui um determinado n˙mero de turmas.
+	 Para cada turma, leia a quantidade de alunos e, para cada aluno, leia a sua m√©dia no semestre.
+	 Informe a m√©dia de cada uma das turmas.
+48 - Uma escola possui um determinado n√∫mero de turmas.
 	 Crie um algoritmo que leia a quantidade de turmas existentes na escola.
-	 Para cada turma, leia a quantidade de alunos e, para cada aluno, leia a sua mÈdia no semestre. Informe a mÈdia de cada uma das turmas.
-49 - Crie um algoritmo que leia um n˙mero n do usu·rio e imprima o padr„o abaixo na tela. Ex: para n = 5. 1 2 3 4 5. 
+	 Para cada turma, leia a quantidade de alunos e, para cada aluno, leia a sua m√©dia no semestre. Informe a m√©dia de cada uma das turmas.
+49 - Crie um algoritmo que leia um n√∫mero n do usu√°rio e imprima o padr√£o abaixo na tela. Ex: para n = 5. 1 2 3 4 5. 

@@ -13,7 +13,7 @@ public class Older { //Pessoa mais velha
         int[] age = new int[n];
 
         for (int i = 0; i < n; i++) {
-            System.out.println("Data from " + (i + 1) + "บ person: ");
+            System.out.println("Data from " + (i + 1) + "ยบ person: ");
             System.out.print("Name: ");
             names[i] = input.next();
             System.out.print("Age: ");

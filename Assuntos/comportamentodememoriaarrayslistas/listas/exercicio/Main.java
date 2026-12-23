@@ -17,8 +17,8 @@ public class Main {
             System.out.println("\nEmployee #" + (i + 1) + ":");
             System.out.print("Id: ");
             Integer id = input.nextInt();
-            while (hasId(employees, id)) { //Verifica se o id já foi informado anteriormente
-                System.out.println("Id already taken! Try again: "); //Se sim, exige a digitação de um id diferente
+            while (hasId(employees, id)) { //Verifica se o id jÃ¡ foi informado anteriormente
+                System.out.println("Id already taken! Try again: "); //Se sim, exige a digitaÃ§Ã£o de um id diferente
                 id = input.nextInt();
             }
 
@@ -37,7 +37,7 @@ public class Main {
         int idEmployee = input.nextInt();
 
 
-        //Método para pegar o id do primeiro funcionário(a) que se encaixa nesse contexto
+        //MÃ©todo para pegar o id do primeiro funcionÃ¡rio(a) que se encaixa nesse contexto
         Employee employee = employees.stream().filter(x -> x.getId() == idEmployee).findFirst().orElse(null);
 
 
@@ -62,7 +62,7 @@ public class Main {
     }
 
 
-    //Papel do método: dizer qual é posição do id na lista
+    //Papel do mÃ©todo: dizer qual Ã© posiÃ§Ã£o do id na lista
     public static Integer positionIdInList(List<Employee> list, int id) {
         for (int i = 0; i < list.size(); i++) {
             if (list.get(i).getId() == id) {
@@ -73,7 +73,7 @@ public class Main {
     }
 
 
-    //Para verificar se já tem um id existente
+    //Para verificar se jÃ¡ tem um id existente
     public static boolean hasId(List<Employee> list, int id) {
         Employee emp = list.stream().filter(x -> x.getId() == id).findFirst().orElse(null);
         return emp != null;

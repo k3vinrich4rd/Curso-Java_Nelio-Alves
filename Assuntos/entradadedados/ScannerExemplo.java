@@ -6,9 +6,9 @@ public class ScannerExemplo {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.print("Digite um nome: ");
-        String primeiroNome = input.nextLine(); // caracteres sem espaço
+        String primeiroNome = input.nextLine(); // caracteres sem espaÃ§o
         System.out.print("Digite um segundo nome: "); // Se usar input.next(); junto com o input.nextLine(); o programa quebra
-        String segundoNome = input.nextLine(); // caracteres com espaço
+        String segundoNome = input.nextLine(); // caracteres com espaÃ§o
         input.close();
 
         System.out.println("O primeiro nome informado foi: " + primeiroNome);

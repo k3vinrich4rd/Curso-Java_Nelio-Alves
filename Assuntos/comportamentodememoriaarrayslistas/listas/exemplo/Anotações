@@ -1,4 +1,4 @@
-Para inserir elementos entre posiÁıes:
+Para inserir elementos entre posi√ß√µes:
 list.add(2, "Marli Candido");
 
 Para ver o tamanho da lista:
@@ -7,15 +7,15 @@ System.out.println(list.size());
 Para remover um elemento da lista:
 list.remove("Marli Candido");
 
-Para remover elementos da lista via posiÁıes:
+Para remover elementos da lista via posi√ß√µes:
 list.remove(4);
 
 Para remover elementos que atendam a um predicado:
 list.removeIf(names -> names.charAt(0) == 'K');
 
-Para procurar a posiÁ„o de um elemento:
+Para procurar a posi√ß√£o de um elemento:
 list.indexOf("Vilma Regiane")
-(Quando o indexOf n„o encontra o elemento, ele retorna -1)
+(Quando o indexOf n√£o encontra o elemento, ele retorna -1)
 
 Para deixar na lista elementos que atendam a um predicado:
 List<String> result = list.stream().filter(names -> names.charAt(0) == 'V').collect(Collectors.toList());
@@ -23,4 +23,4 @@ List<String> result = list.stream().filter(names -> names.charAt(0) == 'V').coll
 Como encontrar elementos na lista que atendem a um predicado:
 String name = list.stream().filter(names -> names.charAt(0) == 'V').findFirst().orElse(null);
 System.out.println(name);
-(Caso esse elemento n„o ser encontrado, vai ser retornado "null")
+(Caso esse elemento n√£o ser encontrado, vai ser retornado "null")

@@ -1,10 +1,10 @@
 package estruturacondicional.exercicios.treino;
 
 import java.util.Scanner;
-//Proposta do código: Efetuar a formulá de bhaskara
+//Proposta do cÃ³digo: Efetuar a formulÃ¡ de bhaskara
 //Formula de Bhaskara
-//Delta não pode ser negativo
-//A não pode ser zero
+//Delta nÃ£o pode ser negativo
+//A nÃ£o pode ser zero
 public class Treino2 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
@@ -21,7 +21,7 @@ public class Treino2 {
             double r2 = (-b - Math.sqrt(delta)) / (2.0 * a);
             System.out.printf("R1 = %.5f\n", r1);
             System.out.printf("R2 = %.5f\n", r2);
-            //Colocando a precedência porque a divisão e multiplicação, tem a mesma precedência
+            //Colocando a precedÃªncia porque a divisÃ£o e multiplicaÃ§Ã£o, tem a mesma precedÃªncia
         }
 
 

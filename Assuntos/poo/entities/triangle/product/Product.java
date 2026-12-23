@@ -11,12 +11,12 @@ public class Product {
     }
 
     public void addProducts(int quantity) {
-        this.quantity += quantity; //Para somar produtos novos a uma quantidade j· existente no estoque
+        this.quantity += quantity; //Para somar produtos novos a uma quantidade j√° existente no estoque
 
     }
 
     public void removeProducts(int quantity) {
-        this.quantity -= quantity; //Para remover produtos novos a uma quantidade j· existente no estoque
+        this.quantity -= quantity; //Para remover produtos novos a uma quantidade j√° existente no estoque
     }
 
     public String toString() {

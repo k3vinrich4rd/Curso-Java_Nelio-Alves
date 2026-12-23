@@ -2,7 +2,7 @@ package estruturacondicional.exercicios.treino;
 
 import java.util.Scanner;
 
-//Proposta do código: Somar as notas e se foi inferior a 60,00 exibir na tela com uma mensagem
+//Proposta do cÃ³digo: Somar as notas e se foi inferior a 60,00 exibir na tela com uma mensagem
 public class Treino1 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

@@ -1,5 +1,5 @@
 package poo;
-//Calculando a area dos tri‚ngulos e mostrando a maior area
+//Calculando a area dos tri√¢ngulos e mostrando a maior area
 import java.util.Scanner;
 
 public class ResolvendoUmProblemaSemPoo {

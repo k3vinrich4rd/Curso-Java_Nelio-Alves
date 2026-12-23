@@ -2,7 +2,7 @@ package comportamentodememoriaarrayslistas.vetores.exercicios.exercicio8;
 
 import java.util.Scanner;
 
-public class BelowAverage { //Abaixo da média
+public class BelowAverage { //Abaixo da mÃ©dia
     public static void main(String[] args) {
 
         Scanner input = new Scanner(System.in);
@@ -11,7 +11,7 @@ public class BelowAverage { //Abaixo da média
 
         double[] numbers = new double[n];
         for (int i = 0; i < numbers.length; i++) {
-            System.out.print("Enter " + (i + 1) + "º number: ");
+            System.out.print("Enter " + (i + 1) + "Âº number: ");
             numbers[i] = input.nextDouble();
         }
 

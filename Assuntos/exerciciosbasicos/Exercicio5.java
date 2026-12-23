@@ -3,7 +3,7 @@ package exerciciosbasicos;
 import java.util.Scanner;
 
 /*
-Crie um algoritmo que leia uma idade de uma pessoa e calcule quantos dias essa pessoa j· viveu.
+Crie um algoritmo que leia uma idade de uma pessoa e calcule quantos dias essa pessoa j√° viveu.
  */
 public class Exercicio5 {
     public static void main(String[] args) {

@@ -1,9 +1,9 @@
-Tem-se um conjunto de dados contendo a altura e o gênero (M, F) de N pessoas. Fazer um programa
-que calcule e escreva a maior e a menor altura do grupo, a média de altura das mulheres, e o número
+Tem-se um conjunto de dados contendo a altura e o gÃªnero (M, F) de N pessoas. Fazer um programa
+que calcule e escreva a maior e a menor altura do grupo, a mÃ©dia de altura das mulheres, e o nÃºmero
 de homens.
 
 Exemplo:
-Quantas pessoas serão digitadas? 5
+Quantas pessoas serÃ£o digitadas? 5
 Altura da 1a pessoa: 1.70
 Genero da 1a pessoa: F
 Altura da 2a pessoa: 1.83

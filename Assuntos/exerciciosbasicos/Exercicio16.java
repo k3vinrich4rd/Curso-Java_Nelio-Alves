@@ -3,7 +3,7 @@ package exerciciosbasicos;
 import java.util.Scanner;
 
 /*
-16 - Crie um algoritmo que leia um número do usuário e informe se e o número é par ou ímpar.
+16 - Crie um algoritmo que leia um nÃºmero do usuÃ¡rio e informe se e o nÃºmero Ã© par ou Ã­mpar.
  */
 public class Exercicio16 {
     public static void main(String[] args) {

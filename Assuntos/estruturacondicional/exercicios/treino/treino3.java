@@ -1,7 +1,7 @@
 package estruturacondicional.exercicios.treino;
 
 import java.util.Scanner;
-//Proposta do código: Exibir o menor numero na tela
+//Proposta do cÃ³digo: Exibir o menor numero na tela
 public class treino3 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

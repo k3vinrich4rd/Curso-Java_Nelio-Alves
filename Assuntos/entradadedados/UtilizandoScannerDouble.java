@@ -6,7 +6,7 @@ public class UtilizandoScannerDouble {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         double x = input.nextDouble();
-        System.out.printf("Você digitou: " + x);
+        System.out.printf("VocÃª digitou: " + x);
         input.close();
     }
 }

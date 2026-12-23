@@ -7,7 +7,7 @@ public class Exercicio8 {
     public static void main(String[] args) {
         // Usando try-with-resources para garantir que o Scanner seja fechado automaticamente
         try (Scanner input = new Scanner(System.in)) {
-            System.out.print("Digite o sal·rio: ");
+            System.out.print("Digite o sal√°rio: ");
             double salary = input.nextDouble();
             double imposto = calculateTax(salary);
 
@@ -17,11 +17,11 @@ public class Exercicio8 {
                 System.out.printf("Imposto a pagar: R$ %.2f%n", imposto);
             }
         } catch (InputMismatchException e) {
-            System.out.println("Entrada inv·lida. Por favor, insira um valor numÈrico v·lido.");
+            System.out.println("Entrada inv√°lida. Por favor, insira um valor num√©rico v√°lido.");
         }
     }
 
-    // MÈtodo para calcular o imposto com base no sal·rio
+    // M√©todo para calcular o imposto com base no sal√°rio
     private static double calculateTax(double salary) {
         double imposto = 0;
 

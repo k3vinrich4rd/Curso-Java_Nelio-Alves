@@ -1,6 +1,6 @@
 package estrturarepetitivas.fori.exercicios;
 /*
-Ler um número inteiro N e calcular todos os seus divisores
+Ler um nÃºmero inteiro N e calcular todos os seus divisores
  */
 import java.util.Scanner;
 

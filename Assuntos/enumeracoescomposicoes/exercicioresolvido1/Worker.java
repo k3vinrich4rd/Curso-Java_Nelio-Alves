@@ -6,17 +6,17 @@ import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.List;
 
-public class Worker { //Funcion·rio
+public class Worker { //Funcion√°rio
     private String name; //Nome
-    private WorkerLevel level; //NÌvel
+    private WorkerLevel level; //N√≠vel
     private Double baseSalary; //Base salarial
 
     private Department department; //Departamento
 
-    //A Lista comeÁa vazia, mas depois podemos adicionar valores a ela e remover tambÈm
-    //Mas de forma algumas podemos alterar essa list por um mÈtodo set
-    private List<HourContract> contracts = new ArrayList<>(); //Ao ter uma composiÁ„o (tem muitos)
-    // … orientado a n„o se colocar no construtor
+    //A Lista come√ßa vazia, mas depois podemos adicionar valores a ela e remover tamb√©m
+    //Mas de forma algumas podemos alterar essa list por um m√©todo set
+    private List<HourContract> contracts = new ArrayList<>(); //Ao ter uma composi√ß√£o (tem muitos)
+    // √â orientado a n√£o se colocar no construtor
 
     public Worker() {
 

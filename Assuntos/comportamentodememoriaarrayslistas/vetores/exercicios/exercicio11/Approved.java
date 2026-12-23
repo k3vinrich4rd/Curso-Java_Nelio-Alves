@@ -13,7 +13,7 @@ public class Approved {
         double[] secondNote = new double[n];
 
         for (int i = 0; i < n; i++) {
-            System.out.println("Enter name, first and second note of " + (i + 1) + "บ student:");
+            System.out.println("Enter name, first and second note of " + (i + 1) + "ยบ student:");
             input.nextLine();
             namesStudents[i] = input.nextLine();
             firstNote[i] = input.nextDouble();

@@ -4,8 +4,8 @@ import java.util.Scanner;
 
 /*
 Escreva um programa para ler as coordenadas (X,Y) de uma quantidade indeterminada de pontos no sistema
-cartesiano. Para cada ponto escrever o quadrante a que ele pertence. O algoritmo ser· encerrado quando pelo
-menos uma de duas coordenadas for NULA (nesta situaÁ„o sem escrever mensagem alguma).
+cartesiano. Para cada ponto escrever o quadrante a que ele pertence. O algoritmo ser√° encerrado quando pelo
+menos uma de duas coordenadas for NULA (nesta situa√ß√£o sem escrever mensagem alguma).
  */
 public class Exercicio2 {
     public static void main(String[] args) {
