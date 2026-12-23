@@ -24,8 +24,12 @@ public class Ex09_MediaDosPares {
             }
         }
 
-        double averagePairs = (double) sumPairs / numbersPairs;
-        System.out.printf("AVERAGE PAIRS = %.1f", averagePairs);
+        if (numbersPairs == 0) {
+            System.out.println("NENHUM NUMERO PAR");
+        } else {
+            double averagePairs = (double) sumPairs / numbersPairs;
+            System.out.printf("AVERAGE PAIRS = %.1f", averagePairs);
+        }
         input.close();
     }
 }

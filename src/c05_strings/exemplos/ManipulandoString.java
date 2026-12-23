@@ -19,11 +19,10 @@ public class ManipulandoString {
         System.out.println("Original: -" + original + "-");
         System.out.println("toLoweCase: -" + s01 + "-");
         System.out.println("toUpperCase: -" + s02 + "-");
-        System.out.println("toUpperCase: -" + s03 + "-");
+        System.out.println("trim: -" + s03 + "-");
         System.out.println("substring(2): -" + s04 + "-");
         System.out.println("substring(2, 9): -" + s05 + "-");
         System.out.println("replace('a', 'x'): -" + s06 + "-");
-        System.out.println("replace('abc', 'xy'): -" + s07 + "-");
         System.out.println("replace('abc', 'xy'): -" + s07 + "-");
         System.out.println("index of 'bc': " + i);
         System.out.println("Last index of 'bc': " + j);

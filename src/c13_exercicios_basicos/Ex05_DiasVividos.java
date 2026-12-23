@@ -11,7 +11,7 @@ public class Ex05_DiasVividos {
 
         System.out.print("Enter your age and find out how many days you've lived: ");
         int age = input.nextInt();
-        int daysAlreadyLived = age * 366;
+        int daysAlreadyLived = age * 365;
         System.out.println("\nYou already lived: " + daysAlreadyLived);
         input.close();
     }

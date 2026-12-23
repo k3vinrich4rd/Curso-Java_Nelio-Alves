@@ -30,7 +30,7 @@ public class Ex03_Alturas { //Média das alturas
         }
         double mediaDasAlturas = soma / n;
 
-        System.out.printf("\nAltura média: %.2f", mediaDasAlturas);
+        System.out.printf("\nAltura média: %.2f%n", mediaDasAlturas);
 
         int contador = 0;
         for (int i = 0; i < n; i++) {

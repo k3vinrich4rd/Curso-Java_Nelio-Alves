@@ -27,6 +27,7 @@ public class Ex10_PessoaMaisVelha { //Pessoa mais velha
         for (int i = 0; i < n; i++) {
             if (age[i] > ageOfMajority){
                 higherPosition = i;
+                ageOfMajority = age[i];
             }
         }
 

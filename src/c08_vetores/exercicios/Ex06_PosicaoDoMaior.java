@@ -17,7 +17,7 @@ public class Ex06_PosicaoDoMaior { //Posição do maior valor
         }
 
         double largerValue = numbers[0];
-        double higherPosition = 0;
+        int higherPosition = 0;
 
         for (int i = 0; i < numbers.length; i++) {
             if (numbers[i] > largerValue) {

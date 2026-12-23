@@ -10,9 +10,9 @@ public class Treino3_MenorDeTres {
         int secondNumber = input.nextInt();
         int thirdNumber = input.nextInt();
 
-        if (oneNumber < secondNumber && oneNumber < thirdNumber) {
+        if (oneNumber <= secondNumber && oneNumber <= thirdNumber) {
             System.out.println("SMALLER = " + oneNumber);
-        } else if (secondNumber < oneNumber && secondNumber < thirdNumber) {
+        } else if (secondNumber <= oneNumber && secondNumber <= thirdNumber) {
             System.out.println("SMALLER = " + secondNumber);
         } else {
             System.out.println("SMALLER = " + thirdNumber);

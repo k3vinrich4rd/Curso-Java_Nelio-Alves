@@ -25,7 +25,7 @@ public class Ex11_Aprovados {
         System.out.println("Approved students: ");
 
         for (int i = 0; i < n; i++) {
-            average = firstNote[i] + secondNote[i] / 2;
+            average = (firstNote[i] + secondNote[i]) / 2;
             if (average >= 6) {
                 System.out.println(namesStudents[i]);
             }

@@ -19,9 +19,9 @@ public class MaiorDeTres {
 
     public static int max(int firstNumber, int secondNumber, int thirdNumber) {
         int aux;
-        if ((firstNumber > secondNumber) && firstNumber > thirdNumber) {
+        if ((firstNumber >= secondNumber) && firstNumber >= thirdNumber) {
             aux = firstNumber;
-        } else if ((secondNumber > firstNumber) && secondNumber > thirdNumber) {
+        } else if ((secondNumber >= firstNumber) && secondNumber >= thirdNumber) {
             aux = secondNumber;
         } else {
             aux = thirdNumber;

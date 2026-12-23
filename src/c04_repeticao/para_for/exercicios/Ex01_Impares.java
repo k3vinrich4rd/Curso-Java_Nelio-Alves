@@ -11,7 +11,7 @@ public class Ex01_Impares {
         int x = input.nextInt();
 
 
-        for (int i = 0; i < x; i++) {
+        for (int i = 0; i <= x; i++) {
             if (i % 2 != 0) {
                 System.out.println(i);
             }
