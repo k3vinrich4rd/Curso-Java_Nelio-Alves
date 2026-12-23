@@ -1,9 +1,14 @@
 package c01_entrada_e_saida.exemplos;
-// Trabalhando com nextLine
+
 import java.util.Scanner;
-/*
-Para não dar uma quebra de linha pendente ao utilizar o nextLine
-É necessário usar um nextLine antes do nextLine que você vai requisitar
+
+/**
+ * A armadilha do nextLine() depois de nextInt().
+ * <p>Por que: nextInt() lê só o número e deixa o Enter no buffer; o nextLine() seguinte leria esse
+ * resto vazio.
+ * <p>Observe: com o nextLine() "de limpeza", as três frases aparecem inteiras.
+ * <p>Anotações do estudo: Para não dar uma quebra de linha pendente ao utilizar o nextLine É necessário
+ * usar um nextLine antes do nextLine que você vai requisitar
  */
 public class ParaLerUmTextoAteAQuebraDeLinha {
     public static void main(String[] args) {
@@ -25,8 +30,6 @@ public class ParaLerUmTextoAteAQuebraDeLinha {
         System.out.println(frase);
         System.out.println(frase2);
         System.out.println(frase3);
-
-
 
     }
 }

@@ -2,6 +2,9 @@ package c03_condicionais.treino;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> cobrar só o excedente de 100 minutos.
+ */
 public class Treino4_ContaDeTelefone {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

@@ -1,5 +1,10 @@
 package c07_poo.membros_estaticos.terceira_versao.util;
 
+/**
+ * Classe utilitária: tudo static.
+ * <p>Por que: funções que só dependem dos parâmetros.
+ * <p>Observe: PI é uma constante (static final, em MAIÚSCULAS).
+ */
 public class Calculator2 {
     public static final double PI = 3.14159; //Constante
 

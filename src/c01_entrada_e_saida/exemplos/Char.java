@@ -1,7 +1,12 @@
 package c01_entrada_e_saida.exemplos;
-// Declarando um char
+
 import java.util.Scanner;
-// Declarando uma variável do tipo char:
+
+/**
+ * Ler um único caractere (char).
+ * <p>Por que: o Scanner não tem nextChar(); lê-se a palavra e pega-se a posição 0.
+ * <p>Observe: digitando "Kevin", só o K é guardado.
+ */
 public class Char {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

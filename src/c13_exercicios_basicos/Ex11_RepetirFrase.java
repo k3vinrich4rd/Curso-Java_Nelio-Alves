@@ -2,8 +2,10 @@ package c13_exercicios_basicos;
 
 import java.util.Scanner;
 
-/*
-11 - Crie um algoritmo que leia uma frase do usuário e escreva na tela exatamente o que o usuário digitar.
+/**
+ * <p><b>Treina:</b> ler e repetir uma frase.
+ * <p>Enunciado: 11 - Crie um algoritmo que leia uma frase do usuário e escreva na tela exatamente o que
+ * o usuário digitar.
  */
 public class Ex11_RepetirFrase {
     public static void main(String[] args) {

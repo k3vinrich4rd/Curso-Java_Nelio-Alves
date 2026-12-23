@@ -1,5 +1,10 @@
 package c05_strings.exemplos;
 
+/**
+ * Principais métodos de String.
+ * <p>Por que: String é imutável; cada método devolve uma String NOVA e a original não muda.
+ * <p>Observe: os traços "-" nas pontas mostram onde há espaços sobrando.
+ */
 public class ManipulandoString {
     public static void main(String[] args) {
 
@@ -13,8 +18,7 @@ public class ManipulandoString {
         String s06 = original.replace('a', 'x');//replace = substituir (troca o oldChar pelo newChar)
         String s07 = original.replace("abc", "xy");//replace = substituir (troca o oldChar pelo newChar)
         int i = original.indexOf("bc"); //Revela a posição inicial do indice da string
-        int j = original.lastIndexOf("bc"); // Revela a posição final do indice da string
-
+        int j = original.lastIndexOf("bc"); // posição onde começa a ÚLTIMA ocorrência
 
         System.out.println("Original: -" + original + "-");
         System.out.println("toLoweCase: -" + s01 + "-");

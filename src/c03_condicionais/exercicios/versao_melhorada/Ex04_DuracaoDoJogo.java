@@ -3,10 +3,12 @@ package c03_condicionais.exercicios.versao_melhorada;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
-/*
-Leia a hora inicial e a hora final de um jogo. A seguir, calcule a duração do jogo, sabendo que o mesmo pode
-começar em um dia e terminar em outro, tendo uma duração mínima de 1 hora e máxima de 24 horas.
-*/
+/**
+ * <p><b>Treina:</b> validar faixa de horas e sair cedo com return.
+ * <p>Enunciado: Leia a hora inicial e a hora final de um jogo. A seguir, calcule a duração do jogo,
+ * sabendo que o mesmo pode começar em um dia e terminar em outro, tendo uma duração mínima de 1 hora e
+ * máxima de 24 horas.
+ */
 public class Ex04_DuracaoDoJogo {
     public static void main(String[] args) {
         // Usando try-with-resources para garantir que o Scanner seja fechado automaticamente

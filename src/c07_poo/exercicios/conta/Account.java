@@ -1,5 +1,8 @@
 package c07_poo.exercicios.conta;
 
+/**
+ * <p><b>Treina:</b> encapsulamento: saldo só muda por depósito e saque (taxa de 5,00).
+ */
 public class Account {
 
     private int number; // Número da conta
@@ -7,7 +10,6 @@ public class Account {
     private String holder; //Proprietário(a)
 
     private double balance; // Saldo em conta
-
 
     public Account(int number, String holder) {
         this.number = number;
@@ -62,11 +64,3 @@ public class Account {
         // or this.balance
     }
 }
-
-
-
-
-
-
-
-

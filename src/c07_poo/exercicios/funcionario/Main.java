@@ -2,6 +2,9 @@ package c07_poo.exercicios.funcionario;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> ler o funcionário, mostrar, aumentar e mostrar de novo.
+ */
 public class Main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

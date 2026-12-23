@@ -1,5 +1,9 @@
 package c04_repeticao.para_for.treino;
 
+/**
+ * <p><b>Treina:</b> percorrer os caracteres de uma String e somar os dígitos.
+ * <p>Enunciado: Um número é "mágico" quando a soma dos dígitos é 1, 10, 100, 1000 ou 1000000000.
+ */
 public class NumeroMagico {
     public static void main(String[] args) {
 
@@ -27,10 +31,3 @@ public class NumeroMagico {
         }
     }
 }
-
-
-
-
-
-
-

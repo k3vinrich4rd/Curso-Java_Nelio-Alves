@@ -6,6 +6,11 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.temporal.ChronoUnit;
 
+/**
+ * Somar e subtrair tempo e medir a diferença com Duration.
+ * <p>Por que: os objetos de data são imutáveis; plus e minus devolvem um novo objeto.
+ * <p>Observe: t4 sai negativo (-7) porque o fim vem antes do início.
+ */
 public class CalculosDataHora {
     public static void main(String[] args) {
 
@@ -13,6 +18,7 @@ public class CalculosDataHora {
         LocalDateTime d05 = LocalDateTime.parse("2022-11-21T01:30:26");
         Instant d06 = Instant.parse("2022-11-21T01:30:26Z");
 
+        // d04 continua igual
         LocalDate passWeekLocalDate = d04.minusDays(7); //minus (menos) subtrai dias
         LocalDate nextWeekLocalDate = d04.plusDays(7); // plus (soma) adição de dias
 
@@ -28,6 +34,7 @@ public class CalculosDataHora {
         System.out.println("nextWeekLocalDateTime = " + nextWeekLocalDateTime);
         System.out.println();
 
+        // Instant exige a unidade
         Instant passWeekInstant = d06.minus(7, ChronoUnit.DAYS); //É necessário usar um tipo Enum
         //Para fazer a subtração de dias com um objeto Instant
         Instant nextWeekInstant = d06.plus(7, ChronoUnit.DAYS);
@@ -39,6 +46,7 @@ public class CalculosDataHora {
         System.out.print("----------------------------------------");
         //Para calcular a duração (Não é possível fazer esse calculo com LocalDate
         //É necessário converter antes, para converter:
+        // Duration não aceita LocalDate; converta com atTime ou atStartOfDay
         Duration t1 = Duration.between(passWeekLocalDate.atTime(0, 0), d04.atTime(0, 0));
         System.out.println("\nt1 days = " + t1.toDays());
         //Outra forma de conversão

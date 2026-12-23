@@ -1,5 +1,10 @@
 package c08_vetores.desafio_pensionato;
 
+/**
+ * Classe de um aluguel: nome e e-mail do estudante.
+ * <p>Por que: cada quarto ocupado aponta para um Rent.
+ * <p>Observe: toString define como o quarto aparece na listagem.
+ */
 public class Rent { //Aluguel
     private String name;
     private String email;

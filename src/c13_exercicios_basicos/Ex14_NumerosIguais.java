@@ -2,8 +2,9 @@ package c13_exercicios_basicos;
 
 import java.util.Scanner;
 
-/*
-14 - Crie um algoritmo que leia dois valores (x e y) e informe se eles são iguais.
+/**
+ * <p><b>Treina:</b> comparação com ==, correta para int.
+ * <p>Enunciado: 14 - Crie um algoritmo que leia dois valores (x e y) e informe se eles são iguais.
  */
 public class Ex14_NumerosIguais {
     public static void main(String[] args) {

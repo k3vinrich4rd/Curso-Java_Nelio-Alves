@@ -1,7 +1,12 @@
 package c07_poo.introducao;
-//Calculando a area dos triângulos e mostrando a maior area
+
 import java.util.Scanner;
 
+/**
+ * Área de dois triângulos SEM orientação a objetos.
+ * <p>Por que: mostra o problema que a classe resolve (seis variáveis soltas e a fórmula repetida).
+ * <p>Observe: compare com introducao/triangulo.
+ */
 public class ResolvendoUmProblemaSemPoo {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
@@ -15,9 +20,9 @@ public class ResolvendoUmProblemaSemPoo {
         double yB = input.nextDouble();
         double yC = input.nextDouble();
 
+        // fórmula de Heron: p é o semiperímetro
         double p = (xA + xB + xC) / 2.0;
         double areaTriangleX = Math.sqrt(p * (p - xA) * (p - xB) * (p - xC));
-
 
         p = (yA + yB + yC) / 2.0;
         double areaTriangleY = Math.sqrt(p * (p - yA) * (p - yB) * (p - yC));
@@ -30,7 +35,6 @@ public class ResolvendoUmProblemaSemPoo {
         } else {
             System.out.println("Larger area: Y");
         }
-
 
         input.close();
     }

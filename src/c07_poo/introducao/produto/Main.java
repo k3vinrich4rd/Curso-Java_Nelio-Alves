@@ -2,6 +2,11 @@ package c07_poo.introducao.produto;
 
 import java.util.Scanner;
 
+/**
+ * Usar o Product: preencher atributos, somar e retirar do estoque.
+ * <p>Por que: os atributos são public aqui, ainda sem proteção.
+ * <p>Observe: o total muda a cada operação.
+ */
 public class Main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

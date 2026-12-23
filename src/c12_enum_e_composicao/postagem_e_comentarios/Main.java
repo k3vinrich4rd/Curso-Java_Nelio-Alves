@@ -3,6 +3,11 @@ package c12_enum_e_composicao.postagem_e_comentarios;
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
 
+/**
+ * Resolvido: montar duas postagens com comentários e imprimir.
+ * <p>Por que: mostra a composição funcionando sem teclado.
+ * <p>Observe: println(post) chama o toString.
+ */
 public class Main {
     public static void main(String[] args) throws ParseException {
 
@@ -14,6 +19,7 @@ public class Main {
                 "Traveling to New Zealand ",
                 "I'm going to visit this wonderful country! ",
                 12);
+        // a lista é alterada só por este método
         firstPost.addComment(firstComment);
         firstPost.addComment(secondComment);
 
@@ -29,7 +35,6 @@ public class Main {
 
         System.out.println(firstPost);
         System.out.println(secondPost);
-
 
     }
 }

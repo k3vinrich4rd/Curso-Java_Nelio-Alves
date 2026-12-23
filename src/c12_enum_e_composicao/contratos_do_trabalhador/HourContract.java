@@ -2,6 +2,11 @@ package c12_enum_e_composicao.contratos_do_trabalhador;
 
 import java.util.Date;
 
+/**
+ * Contrato por hora: data, valor e quantidade de horas.
+ * <p>Por que: o trabalhador tem vários contratos.
+ * <p>Observe: totalValue calcula, não é guardado.
+ */
 public class HourContract { //Horas Contrato
     private Date date; //Data
     private Double valuePerHour; //Valor por hora

@@ -2,8 +2,10 @@ package c13_exercicios_basicos;
 
 import java.util.Scanner;
 
-/*
-6 - Crie um algoritmo que lê dois números, X e Y, e mostra o resto da divisão entre eles.
+/**
+ * <p><b>Treina:</b> operador %.
+ * <p>Enunciado: 6 - Crie um algoritmo que lê dois números, X e Y, e mostra o resto da divisão entre
+ * eles.
  */
 public class Ex06_RestoDaDivisao {
     public static void main(String[] args) {

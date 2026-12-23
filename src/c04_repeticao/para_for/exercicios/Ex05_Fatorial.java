@@ -1,10 +1,12 @@
 package c04_repeticao.para_for.exercicios;
-/*
-Ler um valor N. Calcular e escrever seu respectivo fatorial. Fatorial de N = N * (N-1) * (N-2) * (N-3) * ... * 1.
-Lembrando que, por definição, fatorial de 0 é 1.
- */
+
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> acumulador de produto (começa em 1). Atenção: int estoura a partir de 13.
+ * <p>Enunciado: Ler um valor N. Calcular e escrever seu respectivo fatorial. Fatorial de N = N * (N-1)
+ * * (N-2) * (N-3) * ... * 1. Lembrando que, por definição, fatorial de 0 é 1.
+ */
 public class Ex05_Fatorial {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

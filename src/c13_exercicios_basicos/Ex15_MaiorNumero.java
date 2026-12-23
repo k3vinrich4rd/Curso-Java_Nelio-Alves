@@ -2,8 +2,9 @@ package c13_exercicios_basicos;
 
 import java.util.Scanner;
 
-/*
-15 - Crie um algoritmo que leia dois valores (x e y) e informe qual o maior valor.
+/**
+ * <p><b>Treina:</b> comparar dois double (se forem iguais, cai no else).
+ * <p>Enunciado: 15 - Crie um algoritmo que leia dois valores (x e y) e informe qual o maior valor.
  */
 public class Ex15_MaiorNumero {
     public static void main(String[] args) {

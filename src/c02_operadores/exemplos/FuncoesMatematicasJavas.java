@@ -1,5 +1,10 @@
 package c02_operadores.exemplos;
 
+/**
+ * Math.sqrt, Math.pow e Math.abs com a saída explicada.
+ * <p>Por que: os métodos são static, então se chama Math.metodo() sem criar objeto.
+ * <p>Observe: abs(-5.0) vira 5.0 e a raiz de 3 tem muitas casas (use printf para limitar).
+ */
 public class FuncoesMatematicasJavas {
     public static void main(String[] args) {
         double x = 3.0;

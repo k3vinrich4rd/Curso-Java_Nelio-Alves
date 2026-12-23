@@ -2,6 +2,11 @@ package c03_condicionais.exemplos;
 
 import java.util.Scanner;
 
+/**
+ * if dentro de else: três caminhos.
+ * <p>Por que: o segundo teste só acontece se o primeiro falhar.
+ * <p>Observe: compare com EstruturaCondicionalEncadeada2, que faz o mesmo sem aninhar.
+ */
 public class EstruturaCondicionalEncadeada {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

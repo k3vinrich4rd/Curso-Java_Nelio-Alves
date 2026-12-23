@@ -2,6 +2,9 @@ package c03_condicionais.exercicios.versao_melhorada;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> try-with-resources e catch.
+ */
 public class Ex01_Negativo {
     public static void main(String[] args) {
         // Usando try-with-resources para garantir que o Scanner seja fechado automaticamente
@@ -19,4 +22,3 @@ public class Ex01_Negativo {
         }
     }
 }
-

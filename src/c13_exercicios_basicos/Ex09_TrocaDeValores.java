@@ -2,10 +2,11 @@ package c13_exercicios_basicos;
 
 import java.util.Scanner;
 
-/*
-9 - Crie um algoritmo que leia as variáveis inteiras x e y e troque o valor destas variáveis.
-    Isto é, x deve ficar com o valor de y e y deve ficar com o valor de x.
-	Mostre os valores depois da troca.
+/**
+ * <p><b>Treina:</b> variável auxiliar para trocar valores.
+ * <p>Enunciado: 9 - Crie um algoritmo que leia as variáveis inteiras x e y e troque o valor destas
+ * variáveis. Isto é, x deve ficar com o valor de y e y deve ficar com o valor de x. Mostre os valores
+ * depois da troca.
  */
 public class Ex09_TrocaDeValores {
     public static void main(String[] args) {
@@ -25,7 +26,5 @@ public class Ex09_TrocaDeValores {
 
         input.close();
 
-
     }
 }
-

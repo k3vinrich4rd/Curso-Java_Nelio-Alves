@@ -2,6 +2,11 @@ package c07_poo.construtores;
 
 import java.util.Scanner;
 
+/**
+ * Criar um produto passando os dados para o construtor.
+ * <p>Por que: evita objeto pela metade.
+ * <p>Observe: o produto já nasce com nome, preço e quantidade.
+ */
 public class Main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
@@ -14,7 +19,6 @@ public class Main {
         System.out.print("Quantity in stock: ");
         int quantity = input.nextInt();
         Exemplo1Product product = new Exemplo1Product(name, price, quantity);
-
 
         System.out.println("\nProduct data: " + product); // ou product.toString
 

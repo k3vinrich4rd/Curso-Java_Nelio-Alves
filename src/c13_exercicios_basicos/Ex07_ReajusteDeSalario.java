@@ -1,11 +1,12 @@
 package c13_exercicios_basicos;
-/*
-7 - Crie um algoritmo que lê o salário de um funcionário, reajusta o salário em 7% e mostra o resultado.
- */
 
 import java.util.Scanner;
 
-
+/**
+ * <p><b>Treina:</b> porcentagem com double.
+ * <p>Enunciado: 7 - Crie um algoritmo que lê o salário de um funcionário, reajusta o salário em 7% e
+ * mostra o resultado.
+ */
 public class Ex07_ReajusteDeSalario {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
@@ -18,7 +19,6 @@ public class Ex07_ReajusteDeSalario {
         System.out.printf("Your salary after the seven percent increase is: %.2f", adjustment);
 
         input.close();
-
 
     }
 }

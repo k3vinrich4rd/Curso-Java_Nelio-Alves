@@ -2,10 +2,11 @@ package c03_condicionais.exercicios;
 
 import java.util.Scanner;
 
-/*
-Leia 2 valores inteiros (A e B). Após, o programa deve mostrar uma mensagem "Sao Multiplos" ou "Nao sao
-Multiplos", indicando se os valores lidos são múltiplos entre si. Atenção: os números devem poder ser digitados em
-ordem crescente ou decrescente
+/**
+ * <p><b>Treina:</b> operador || (ou). Atenção: se um valor for 0, o % lança ArithmeticException.
+ * <p>Enunciado: Leia 2 valores inteiros (A e B). Após, o programa deve mostrar uma mensagem "Sao
+ * Multiplos" ou "Nao sao Multiplos", indicando se os valores lidos são múltiplos entre si. Atenção: os
+ * números devem poder ser digitados em ordem crescente ou decrescente
  */
 public class Ex03_Multiplos {
     public static void main(String[] args) {

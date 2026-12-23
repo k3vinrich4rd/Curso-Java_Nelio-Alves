@@ -2,10 +2,11 @@ package c01_entrada_e_saida.exercicios;
 
 import java.util.Scanner;
 
-/*
-Fazer um programa que leia o número de um funcionário, seu número de horas trabalhadas, o valor que recebe por
-hora e calcula o salário desse funcionário. A seguir, mostre o número e o salário do funcionário, com duas casas
-decimais.
+/**
+ * <p><b>Treina:</b> misturar int e double e formatar dinheiro.
+ * <p>Enunciado: Fazer um programa que leia o número de um funcionário, seu número de horas trabalhadas,
+ * o valor que recebe por hora e calcula o salário desse funcionário. A seguir, mostre o número e o
+ * salário do funcionário, com duas casas decimais.
  */
 public class Ex04_Salario {
     public static void main(String[] args) {
@@ -20,7 +21,6 @@ public class Ex04_Salario {
         System.out.printf("SALARY = U$ %.2f ", salary);
 
         input.close();
-
 
     }
 }

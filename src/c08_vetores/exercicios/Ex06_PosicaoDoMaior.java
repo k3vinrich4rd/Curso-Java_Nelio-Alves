@@ -2,6 +2,9 @@ package c08_vetores.exercicios;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> guardar o maior valor e o índice dele.
+ */
 public class Ex06_PosicaoDoMaior { //Posição do maior valor
     public static void main(String[] args) {
 
@@ -29,7 +32,6 @@ public class Ex06_PosicaoDoMaior { //Posição do maior valor
 
         System.out.printf("HIGHEST VALUE = %.1f\n", largerValue);
         System.out.print("POSITION OF THE GREATEST VALUE = " + higherPosition);
-
 
     }
 }

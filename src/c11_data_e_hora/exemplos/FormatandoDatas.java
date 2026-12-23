@@ -6,6 +6,11 @@ import java.time.LocalDateTime;
 import java.time.ZoneId;
 import java.time.format.DateTimeFormatter;
 
+/**
+ * Transformar datas em texto com DateTimeFormatter.
+ * <p>Por que: o padrão do Java é ISO (2022-07-20); o brasileiro é dd/MM/yyyy.
+ * <p>Observe: fmt3 converte o Instant para o fuso do computador; fmt5 mantém em UTC.
+ */
 public class FormatandoDatas {
     public static void main(String[] args) {
 
@@ -19,11 +24,11 @@ public class FormatandoDatas {
         DateTimeFormatter fmt2 = DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm"); // Para formatar data e hora
 
         //systemDefault pega o fuso horário do computador
+        // obrigatório para formatar um Instant com padrão de data
         DateTimeFormatter fmt3 = DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm").withZone(ZoneId.systemDefault()); //Considerando o fuso de Sp
 
         DateTimeFormatter fmt4 = DateTimeFormatter.ISO_DATE_TIME; //Data local (Sem fuso horário)
         DateTimeFormatter fmt5 = DateTimeFormatter.ISO_INSTANT; //Data global (com fuso horário)
-
 
         //Para converter a data para formato Br
         System.out.println("d04 = " + d04.format(fmt1)); //Forma de imprimir e como você quer transformar para string

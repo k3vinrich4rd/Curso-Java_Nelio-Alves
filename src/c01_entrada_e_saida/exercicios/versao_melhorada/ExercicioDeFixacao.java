@@ -2,6 +2,9 @@ package c01_entrada_e_saida.exercicios.versao_melhorada;
 
 import java.util.Locale;
 
+/**
+ * <p><b>Treina:</b> montar os textos com String.format antes de imprimir.
+ */
 public class ExercicioDeFixacao {
     public static void main(String[] args) {
         // Configura a localidade para US
@@ -35,4 +38,3 @@ public class ExercicioDeFixacao {
     }
 
 }
-

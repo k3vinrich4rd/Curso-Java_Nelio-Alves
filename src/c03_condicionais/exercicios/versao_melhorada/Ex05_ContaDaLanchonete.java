@@ -3,9 +3,10 @@ package c03_condicionais.exercicios.versao_melhorada;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
-/*
-Com base na tabela abaixo, escreva um programa que leia o código de um item e a quantidade deste item. A
-seguir, calcule e mostre o valor da conta a pagar.
+/**
+ * <p><b>Treina:</b> validar antes de calcular; switch dentro de método.
+ * <p>Enunciado: Com base na tabela abaixo, escreva um programa que leia o código de um item e a
+ * quantidade deste item. A seguir, calcule e mostre o valor da conta a pagar.
  */
 public class Ex05_ContaDaLanchonete {
     public static void main(String[] args) {

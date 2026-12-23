@@ -2,6 +2,11 @@ package c07_poo.membros_estaticos.conversor_de_moeda;
 
 import java.util.Scanner;
 
+/**
+ * Usar membros static sem criar objeto.
+ * <p>Por que: acessa tudo por CurrencyConverter.
+ * <p>Observe: o resultado já inclui o imposto.
+ */
 public class Main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

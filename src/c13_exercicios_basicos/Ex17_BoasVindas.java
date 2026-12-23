@@ -2,10 +2,11 @@ package c13_exercicios_basicos;
 
 import java.util.Scanner;
 
-/*
-17 - Escreva um algoritmo que leia uma letra que represente o sexo de uma pessoa (M para Masculino e F para feminino).
-	 Se for masculino, mostra a mensagem? Seja bem-vindo, Senhor!?, se for feminino, mostra a mensagem ?Seja bem-vinda, Senhora!?.
-
+/**
+ * <p><b>Treina:</b> char com || para aceitar maiúscula e minúscula.
+ * <p>Enunciado: 17 - Escreva um algoritmo que leia uma letra que represente o sexo de uma pessoa (M
+ * para Masculino e F para feminino). Se for masculino, mostra a mensagem? Seja bem-vindo, Senhor!?, se
+ * for feminino, mostra a mensagem ?Seja bem-vinda, Senhora!?.
  */
 public class Ex17_BoasVindas {
     public static void main(String[] args) {
@@ -26,6 +27,3 @@ public class Ex17_BoasVindas {
 
     }
 }
-
-
-

@@ -3,8 +3,11 @@ package c01_entrada_e_saida.exercicios.versao_melhorada;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
-/* Faça um programa para ler dois valores inteiros, e depois mostrar na tela a soma desses números com uma
-mensagem explicativa, conforme exemplos*/
+/**
+ * <p><b>Treina:</b> try-with-resources e tratamento de InputMismatchException.
+ * <p>Enunciado: Faça um programa para ler dois valores inteiros, e depois mostrar na tela a soma desses
+ * números com uma mensagem explicativa, conforme exemplos
+ */
 public class Ex01_Soma {
     public static void main(String[] args) {
 

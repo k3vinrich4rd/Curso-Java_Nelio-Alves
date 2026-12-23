@@ -1,10 +1,12 @@
 package c03_condicionais.treino;
 
 import java.util.Scanner;
-//Proposta do código: Efetuar a formulá de bhaskara
-//Formula de Bhaskara
-//Delta não pode ser negativo
-//A não pode ser zero
+
+/**
+ * <p><b>Treina:</b> validar antes de calcular (a = 0 e delta negativo).
+ * <p>Enunciado: Proposta do código: Efetuar a formulá de bhaskara Formula de Bhaskara Delta não pode
+ * ser negativo A não pode ser zero
+ */
 public class Treino2_Bhaskara {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
@@ -23,7 +25,6 @@ public class Treino2_Bhaskara {
             System.out.printf("R2 = %.5f\n", r2);
             //Colocando a precedência porque a divisão e multiplicação, tem a mesma precedência
         }
-
 
     }
 }

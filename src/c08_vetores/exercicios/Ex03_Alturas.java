@@ -1,8 +1,10 @@
 package c08_vetores.exercicios;
 
-
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> três vetores paralelos (mesmo índice = mesma pessoa).
+ */
 public class Ex03_Alturas { //Média das alturas
     public static void main(String[] args) {
 
@@ -52,4 +54,3 @@ public class Ex03_Alturas { //Média das alturas
 
     }
 }
-

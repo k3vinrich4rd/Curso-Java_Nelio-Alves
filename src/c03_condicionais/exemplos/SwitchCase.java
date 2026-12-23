@@ -2,11 +2,17 @@ package c03_condicionais.exemplos;
 
 import java.util.Scanner;
 
+/**
+ * switch / case: escolher entre valores fixos.
+ * <p>Por que: mais claro que vários else if comparando a mesma variável.
+ * <p>Observe: sem o break, a execução "cai" no case seguinte.
+ */
 public class SwitchCase {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         int daysWeek = input.nextInt();
 
+        // aceita int, char, String e enum
         switch (daysWeek) {
             case 1:
                 System.out.println("Days week: Sunday");
@@ -26,6 +32,7 @@ public class SwitchCase {
             case 6:
                 System.out.println("Days week: Friday");
                 break;
+            // roda quando nenhum case combina
             default:
                 System.out.println("Days week: value invalid");
                 break;

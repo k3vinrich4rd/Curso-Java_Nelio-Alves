@@ -5,11 +5,19 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 
-//https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html
+/**
+ * Criar LocalDate, LocalDateTime e Instant: agora, a partir de texto e a partir de números.
+ * <p>Por que: LocalDate = só data; LocalDateTime = data e hora sem fuso; Instant = momento global
+ * (UTC).
+ * <p>Observe: o Instant sai com Z no final e os "agora" mudam a cada execução.
+ * <p>Anotações do estudo:
+ * https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html
+ */
 public class Instanciacao {
     public static void main(String[] args) {
 
         //Dia, mês, ano e hora
+        // MM = mês, mm = minuto, HH = hora de 0 a 23
         DateTimeFormatter fmt2 = DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm"); //Formata datas de String para objeto data hora
 
         LocalDate d01 = LocalDate.now(); //A partir do agora
@@ -37,7 +45,6 @@ public class Instanciacao {
         System.out.println("\nd09 = " + d09.toString());
         System.out.println("\nd10 = " + d10.toString());
         System.out.println("\nd11 = " + d11.toString());
-
 
     }
 }

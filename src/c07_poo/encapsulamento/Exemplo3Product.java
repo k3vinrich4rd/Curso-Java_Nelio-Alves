@@ -1,5 +1,10 @@
 package c07_poo.encapsulamento;
 
+/**
+ * Versão com atributos public, sem get/set (o "antes" do encapsulamento).
+ * <p>Por que: fica para comparar; qualquer classe pode alterar price direto, até com valor negativo.
+ * <p>Observe: o Main deste pacote importa a versão encapsulada, que está em sobrecarga.
+ */
 public class Exemplo3Product {
     public String name;
     public double price;
@@ -13,7 +18,6 @@ public class Exemplo3Product {
         this.name = name;
         this.price = price;
         this.quantity = quantity;
-
 
     }
 

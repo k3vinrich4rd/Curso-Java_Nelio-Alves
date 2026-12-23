@@ -5,6 +5,11 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.ZoneId;
 
+/**
+ * Converter um Instant para data e hora local de um fuso, e ler partes da data.
+ * <p>Por que: o mesmo momento tem horário diferente em cada lugar.
+ * <p>Observe: 01:30Z em julho vira 02:30 em Portugal; em São Paulo, 22:30 do dia anterior.
+ */
 public class ConvertendoFusoHorario {
     public static void main(String[] args) {
 
@@ -13,6 +18,7 @@ public class ConvertendoFusoHorario {
         Instant d06 = Instant.parse("2022-07-20T01:30:26Z");
 
         //Para converter o instant para data local considerando o fuso horário do meu pc
+        // fuso configurado no computador
         LocalDate r1 = LocalDate.ofInstant(d06, ZoneId.systemDefault());
         LocalDate r2 = LocalDate.ofInstant(d06, ZoneId.of("Portugal"));
 
@@ -24,6 +30,7 @@ public class ConvertendoFusoHorario {
         System.out.println("r3 = " + r3);
         System.out.println("r4 = " + r4);
 
+        // getters para pegar cada parte
         System.out.println("d04 dia = " + d04.getDayOfMonth());
         System.out.println("d04 mês = " + d04.getMonthValue());
         System.out.println("d04 ano = " + d04.getYear());
@@ -31,10 +38,6 @@ public class ConvertendoFusoHorario {
         System.out.println("d05 hora = " + d05.getHour());
         System.out.println("d05 minutos = " + d05.getMinute());
 
-
-
-
     }
-
 
 }

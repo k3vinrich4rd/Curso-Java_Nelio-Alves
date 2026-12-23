@@ -2,6 +2,9 @@ package c08_vetores.exercicios;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> for-each, cast para double e caso sem nenhum par.
+ */
 public class Ex09_MediaDosPares {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

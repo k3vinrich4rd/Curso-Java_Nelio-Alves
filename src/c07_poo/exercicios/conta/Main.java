@@ -2,6 +2,11 @@ package c07_poo.exercicios.conta;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> escolher o construtor conforme exista depósito inicial.
+ * <p>Enunciado: Cadastrar uma conta (com ou sem depósito inicial), depositar, sacar e mostrar os dados
+ * a cada passo.
+ */
 public class Main {
     public static void main(String[] args) {
 
@@ -41,7 +46,6 @@ public class Main {
         System.out.println(account);
 
         input.close();
-
 
     }
 

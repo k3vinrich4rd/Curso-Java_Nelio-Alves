@@ -1,5 +1,8 @@
 package c07_poo.exercicios.retangulo;
 
+/**
+ * <p><b>Treina:</b> métodos que calculam a partir dos atributos (área, perímetro, diagonal) e toString.
+ */
 public class Rectangle {
     public double width; // largura (base)
     public double height; // Altura

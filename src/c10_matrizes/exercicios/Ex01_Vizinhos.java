@@ -2,6 +2,11 @@ package c10_matrizes.exercicios;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> procurar um valor e olhar os vizinhos sem sair dos limites.
+ * <p>Enunciado: Ler uma matriz M x N e um número X; para cada ocorrência de X, mostrar os vizinhos à
+ * esquerda, acima, à direita e abaixo.
+ */
 public class Ex01_Vizinhos {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
@@ -15,7 +20,6 @@ public class Ex01_Vizinhos {
             }
         }
         int x = input.nextInt();
-
 
         for (int i = 0; i < numbers.length; i++) {
             for (int j = 0; j < numbers[i].length; j++) {
@@ -41,8 +45,3 @@ public class Ex01_Vizinhos {
         input.close();
     }
 }
-
-
-
-
-

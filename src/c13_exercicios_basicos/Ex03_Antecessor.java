@@ -2,8 +2,9 @@ package c13_exercicios_basicos;
 
 import java.util.Scanner;
 
-/*
-3 - Crie um algoritmo que leia um número inteiro e mostre seu antecessor.
+/**
+ * <p><b>Treina:</b> subtrair 1 de um número.
+ * <p>Enunciado: 3 - Crie um algoritmo que leia um número inteiro e mostre seu antecessor.
  */
 public class Ex03_Antecessor {
     public static void main(String[] args) {

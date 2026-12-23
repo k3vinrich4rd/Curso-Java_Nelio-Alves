@@ -1,11 +1,14 @@
 package c04_repeticao.para_for.exercicios;
-/*
-Leia um valor inteiro N. este valor será a quantidade de valores inteiros X que serão lidos em seguida.
-Mostre quantos destes valores X estão no intervalo [10,20] e quantos estão fora do intervalo, mostrando
-essas informações conforme exemplo (use a palavra "in" para dentro do intervalo, e "out." para fora do intervalo).
- */
+
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> dois contadores dentro do laço.
+ * <p>Enunciado: Leia um valor inteiro N. este valor será a quantidade de valores inteiros X que serão
+ * lidos em seguida. Mostre quantos destes valores X estão no intervalo [10,20] e quantos estão fora do
+ * intervalo, mostrando essas informações conforme exemplo (use a palavra "in" para dentro do intervalo,
+ * e "out." para fora do intervalo).
+ */
 public class Ex02_DentroEForaDoIntervalo {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

@@ -2,6 +2,10 @@ package c04_repeticao.enquanto_while.exercicios;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> repetir até a entrada passar na validação. Atenção: só testa o mínimo do primeiro e
+ * o máximo do segundo.
+ */
 public class Ex10_ValidaEntreUmESeis {
     public static void main(String[] args) {
         int a = 0;

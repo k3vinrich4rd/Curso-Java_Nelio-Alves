@@ -4,12 +4,17 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
+/**
+ * Lista de objetos: cadastrar sem repetir id, buscar por id e aumentar salário.
+ * <p>Por que: a quantidade é informada em tempo de execução e a busca usa stream.
+ * <p>Observe: id repetido é recusado; id inexistente no aumento só gera aviso.
+ * <p>Treina: ArrayList de objetos, stream/filter e métodos auxiliares.
+ */
 public class Main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.print("How many employees will be registered? ");
         int N = input.nextInt();
-
 
         List<Employee> employees = new ArrayList<>();
 
@@ -17,6 +22,7 @@ public class Main {
             System.out.println("\nEmployee #" + (i + 1) + ":");
             System.out.print("Id: ");
             Integer id = input.nextInt();
+            // repete até o id ser novo
             while (hasId(employees, id)) { //Verifica se o id já foi informado anteriormente
                 System.out.println("Id already taken! Try again: "); //Se sim, exige a digitação de um id diferente
                 id = input.nextInt();
@@ -36,10 +42,9 @@ public class Main {
         System.out.print("\nEnter the employee id that will have salary increase: ");
         int idEmployee = input.nextInt();
 
-
         //Método para pegar o id do primeiro funcionário(a) que se encaixa nesse contexto
+        // null quando o id não existe
         Employee employee = employees.stream().filter(x -> x.getId() == idEmployee).findFirst().orElse(null);
-
 
         // Integer pos = positionIdInList(employees, idEmployee);
         if (employee == null) {
@@ -56,11 +61,9 @@ public class Main {
             System.out.println(employee1);
         }
 
-
         input.close();
 
     }
-
 
     //Papel do método: dizer qual é posição do id na lista
     public static Integer positionIdInList(List<Employee> list, int id) {
@@ -71,7 +74,6 @@ public class Main {
         }
         return null;
     }
-
 
     //Para verificar se já tem um id existente
     public static boolean hasId(List<Employee> list, int id) {

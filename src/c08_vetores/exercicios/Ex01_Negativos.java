@@ -2,6 +2,9 @@ package c08_vetores.exercicios;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> percorrer e filtrar.
+ */
 public class Ex01_Negativos { //Números não negativos
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

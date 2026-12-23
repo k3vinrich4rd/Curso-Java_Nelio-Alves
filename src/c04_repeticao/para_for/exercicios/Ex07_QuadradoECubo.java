@@ -2,10 +2,11 @@ package c04_repeticao.para_for.exercicios;
 
 import java.util.Scanner;
 
-/*
-Fazer um programa para ler um número inteiro positivo N. O programa deve então mostrar na tela N linhas,
-começando de 1 até N. Para cada linha, mostrar o número da linha, depois o quadrado e o cubo do valor, conforme
-exemplo.
+/**
+ * <p><b>Treina:</b> várias contas por volta do laço.
+ * <p>Enunciado: Fazer um programa para ler um número inteiro positivo N. O programa deve então mostrar
+ * na tela N linhas, começando de 1 até N. Para cada linha, mostrar o número da linha, depois o quadrado
+ * e o cubo do valor, conforme exemplo.
  */
 public class Ex07_QuadradoECubo {
     public static void main(String[] args) {

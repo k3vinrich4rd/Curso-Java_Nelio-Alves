@@ -2,6 +2,11 @@ package c07_poo.sobrecarga;
 
 import java.util.Scanner;
 
+/**
+ * Usar o construtor de dois parâmetros.
+ * <p>Por que: quantidade em estoque é opcional na criação.
+ * <p>Observe: o primeiro "Product data" mostra 0 units.
+ */
 public class Main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
@@ -12,7 +17,6 @@ public class Main {
         System.out.print("Price: ");
         double price = input.nextDouble();
         Exemplo3Product product = new Exemplo3Product(name, price);
-
 
         System.out.println("\nProduct data: " + product); // ou product.toString
 

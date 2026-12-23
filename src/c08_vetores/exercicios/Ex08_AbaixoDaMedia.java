@@ -2,6 +2,9 @@ package c08_vetores.exercicios;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> média e segundo percurso.
+ */
 public class Ex08_AbaixoDaMedia { //Abaixo da média
     public static void main(String[] args) {
 
@@ -28,7 +31,6 @@ public class Ex08_AbaixoDaMedia { //Abaixo da média
                 System.out.printf("%.1f\n", numbers[i]);
             }
         }
-
 
         input.close();
     }

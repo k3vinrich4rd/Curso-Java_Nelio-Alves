@@ -2,8 +2,10 @@ package c13_exercicios_basicos;
 
 import java.util.Scanner;
 
-/*
-4 - Crie um algoritmo que lê dois números inteiros, X e Y, e mostre o resultado da multiplicação de x por y.
+/**
+ * <p><b>Treina:</b> multiplicação de dois int.
+ * <p>Enunciado: 4 - Crie um algoritmo que lê dois números inteiros, X e Y, e mostre o resultado da
+ * multiplicação de x por y.
  */
 public class Ex04_Multiplicacao {
     public static void main(String[] args) {

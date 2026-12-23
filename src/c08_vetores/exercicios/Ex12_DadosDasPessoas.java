@@ -2,6 +2,10 @@ package c08_vetores.exercicios;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> menor, maior, média condicional e contagem. Atenção: espera M ou F maiúsculos e ao
+ * menos uma mulher.
+ */
 public class Ex12_DadosDasPessoas {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
@@ -20,7 +24,6 @@ public class Ex12_DadosDasPessoas {
 
         double shortestHeight = height[0];
         double greaterHeight = height[0];
-
 
         for (int i = 0; i < n; i++) {
             if (height[i] > greaterHeight) {

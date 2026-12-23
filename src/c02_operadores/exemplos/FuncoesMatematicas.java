@@ -1,5 +1,10 @@
 package c02_operadores.exemplos;
-// Funções matemáticas:
+
+/**
+ * Funções matemáticas da classe Math.
+ * <p>Por que: raiz, potência e valor absoluto já vêm prontos, sem import.
+ * <p>Observe: todas devolvem double aqui, mesmo quando o resultado é redondo (19683.0).
+ */
 public class FuncoesMatematicas {
     public static void main(String[] args) {
         double x = 3;

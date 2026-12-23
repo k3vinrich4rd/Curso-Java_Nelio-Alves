@@ -3,13 +3,13 @@ package c01_entrada_e_saida.exercicios.versao_melhorada;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
-/*
-Fazer um programa para ler quatro valores inteiros A, B, C e D.
-A seguir, calcule e mostre a diferença do produto
-de A e B pelo produto de C e D
-segundo a fórmula: DIFERENCA = (A * B - C * D).
-
-*/
+/**
+ * <p><b>Treina:</b> validação da entrada. Atenção: esta versão recusa zero, restrição que o enunciado
+ * não pede.
+ * <p>Enunciado: Fazer um programa para ler quatro valores inteiros A, B, C e D. A seguir, calcule e
+ * mostre a diferença do produto de A e B pelo produto de C e D segundo a fórmula: DIFERENCA = (A * B -
+ * C * D).
+ */
 public class Ex03_DiferencaDeProdutos {
     public static void main(String[] args) {
         try (Scanner input = new Scanner(System.in)) {

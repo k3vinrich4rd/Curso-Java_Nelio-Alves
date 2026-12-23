@@ -2,6 +2,9 @@ package c04_repeticao.enquanto_while.treino;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> ler pares até serem iguais.
+ */
 public class  Treino1_CrescenteOuDecrescente {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

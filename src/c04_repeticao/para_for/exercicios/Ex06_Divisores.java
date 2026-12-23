@@ -1,9 +1,11 @@
 package c04_repeticao.para_for.exercicios;
-/*
-Ler um número inteiro N e calcular todos os seus divisores
- */
+
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> testar todos os candidatos com %.
+ * <p>Enunciado: Ler um número inteiro N e calcular todos os seus divisores
+ */
 public class Ex06_Divisores {
     public static void main(String[] args) {
 

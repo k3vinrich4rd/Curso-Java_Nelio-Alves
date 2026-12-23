@@ -1,5 +1,8 @@
 package c07_poo.exercicios.funcionario;
 
+/**
+ * <p><b>Treina:</b> salário líquido e aumento por porcentagem sobre o bruto.
+ */
 public class Employee {
 
     public String name;

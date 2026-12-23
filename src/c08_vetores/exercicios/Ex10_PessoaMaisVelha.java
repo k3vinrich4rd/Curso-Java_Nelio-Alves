@@ -2,6 +2,9 @@ package c08_vetores.exercicios;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> maior valor em um vetor e nome em outro.
+ */
 public class Ex10_PessoaMaisVelha { //Pessoa mais velha
     public static void main(String[] args) {
 
@@ -22,7 +25,6 @@ public class Ex10_PessoaMaisVelha { //Pessoa mais velha
 
         int ageOfMajority = age[0];
         int higherPosition = 0;
-
 
         for (int i = 0; i < n; i++) {
             if (age[i] > ageOfMajority){

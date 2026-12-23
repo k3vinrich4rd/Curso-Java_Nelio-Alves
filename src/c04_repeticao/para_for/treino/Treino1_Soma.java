@@ -2,6 +2,9 @@ package c04_repeticao.para_for.treino;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> acumulador de soma com N leituras.
+ */
 public class Treino1_Soma {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

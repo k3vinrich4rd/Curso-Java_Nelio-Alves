@@ -1,5 +1,8 @@
 package c07_poo.exercicios.aluno;
 
+/**
+ * <p><b>Treina:</b> métodos que decidem com base nos atributos (nota final e pontos que faltam).
+ */
 public class Student {
 
     public String name;

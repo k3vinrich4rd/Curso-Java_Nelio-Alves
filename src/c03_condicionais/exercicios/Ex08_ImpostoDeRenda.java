@@ -2,6 +2,11 @@ package c03_condicionais.exercicios;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> cálculo por faixas, somando o imposto das faixas anteriores.
+ * <p>Enunciado: Calcular o imposto: até 2000 isento; até 3000, 8%; até 4500, 18%; acima, 28% (cada taxa
+ * só na sua faixa).
+ */
 public class Ex08_ImpostoDeRenda {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

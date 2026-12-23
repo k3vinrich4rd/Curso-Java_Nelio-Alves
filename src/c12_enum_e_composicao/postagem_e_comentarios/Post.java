@@ -5,9 +5,15 @@ import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
 
+/**
+ * Postagem com lista de comentários e toString montado com StringBuilder.
+ * <p>Por que: StringBuilder evita criar uma String nova a cada concatenação em laço.
+ * <p>Observe: a saída tem título, likes, data, conteúdo e os comentários.
+ */
 public class Post { //Postar
 
     //Para não ter uma cópia do objeto a cada momento da aplicação
+    // um formatador só para todos os posts
     private static SimpleDateFormat sdf = new SimpleDateFormat("dd/MM/yyyy HH:mm:ss");
     private Date moment; //Momento
     private String title; //Titulo
@@ -83,7 +89,6 @@ public class Post { //Postar
             sb.append(comment.getText() + "\n");
         }
         return sb.toString();
-
 
     }
 }

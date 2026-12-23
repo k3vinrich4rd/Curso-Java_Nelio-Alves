@@ -1,12 +1,16 @@
 package c12_enum_e_composicao.contratos_do_trabalhador;
 
 import c12_enum_e_composicao.contratos_do_trabalhador.enums.WorkerLevel;
-
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.Scanner;
 
+/**
+ * Resolvido: calcular o ganho de um trabalhador em um mês.
+ * <p>Por que: junta enum, composição, lista e datas.
+ * <p>Observe: informe o mês como MM/AAAA.
+ */
 public class Main {
     public static void main(String[] args) throws ParseException {
 
@@ -27,13 +31,13 @@ public class Main {
         Worker worker = new Worker(workerName, WorkerLevel.valueOf(workerLevel), baseSalary,
                 new Department(departmentName)); //valueOf - para converter enum para String
 
-
         System.out.print("How many contracts to this worker? ");
         int n = input.nextInt();
 
         for (int i = 1; i <= n; i++) {
             System.out.println("Enter contract #" + i + " data: "); //Digite os dados do contrato
             System.out.print("Date (DD/MM/YYYY): ");// Data
+            // texto -> Date; lança ParseException, por isso o throws no main
             Date contractDate = sdf.parse(input.next());
             System.out.print("Value per hour: "); // Valor por hora
             double valuePerHour = input.nextDouble();
@@ -50,7 +54,6 @@ public class Main {
         System.out.println("Name: " + worker.getName()); // Nome
         System.out.println("Department: " + worker.getDepartment().getName()); //Departamento
         System.out.println("Income for  " + montAndYear + ": " + String.format("%.2f", worker.income(year, month)));
-
 
         input.close();
     }

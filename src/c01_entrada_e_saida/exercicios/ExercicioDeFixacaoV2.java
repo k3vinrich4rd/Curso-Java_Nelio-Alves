@@ -2,6 +2,9 @@ package c01_entrada_e_saida.exercicios;
 
 import java.util.Locale;
 
+/**
+ * <p><b>Treina:</b> segunda tentativa do exercício de formatação, misturando concatenação e printf.
+ */
 public class ExercicioDeFixacaoV2 {
     public static void main(String[] args) {
 

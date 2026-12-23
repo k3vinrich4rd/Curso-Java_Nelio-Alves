@@ -1,5 +1,10 @@
 package c07_poo.membros_estaticos.segunda_versao.util;
 
+/**
+ * Calculadora com métodos de instância.
+ * <p>Por que: serve de comparação com Calculator2, toda static.
+ * <p>Observe: PI é final, mas cada objeto tem o seu.
+ */
 public class Calculator {
     public final double PI = 3.14159; //Constante
 

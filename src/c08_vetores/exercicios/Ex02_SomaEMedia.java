@@ -2,6 +2,9 @@ package c08_vetores.exercicios;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> soma e média de um vetor.
+ */
 public class Ex02_SomaEMedia { //Média e soma
 
     public static void main(String[] args) {
@@ -31,7 +34,6 @@ public class Ex02_SomaEMedia { //Média e soma
 
         System.out.printf("\nSUM = %.2f\n", sum);
         System.out.printf("AVERAGE = %.2f\n", average);
-
 
         input.close();
     }

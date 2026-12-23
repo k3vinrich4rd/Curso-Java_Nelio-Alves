@@ -2,6 +2,9 @@ package c01_entrada_e_saida.exercicios;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> ler String, int e double em uma linha.
+ */
 public class LendoDadosNaMesmaLinha {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

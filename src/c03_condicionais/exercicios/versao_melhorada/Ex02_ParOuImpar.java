@@ -3,9 +3,11 @@ package c03_condicionais.exercicios.versao_melhorada;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
-public class Ex02_ParOuImpar {/*
-Fazer um programa para ler um número inteiro e dizer se este número é par ou ímpar.
+/**
+ * <p><b>Treina:</b> par ou ímpar com tratamento de entrada inválida.
+ * <p>Enunciado: Fazer um programa para ler um número inteiro e dizer se este número é par ou ímpar.
  */
+public class Ex02_ParOuImpar {
 
     public static void main(String[] args) {
         // Usando try-with-resources para garantir que o Scanner seja fechado automaticamente

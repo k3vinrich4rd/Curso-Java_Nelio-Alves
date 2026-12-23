@@ -2,8 +2,10 @@ package c13_exercicios_basicos;
 
 import java.util.Scanner;
 
-/*
-1 - Crie um algoritmo que escreve o seu nome completo, colocando uma palavra em cada linha.
+/**
+ * <p><b>Treina:</b> nome, em várias linhas.
+ * <p>Enunciado: 1 - Crie um algoritmo que escreve o seu nome completo, colocando uma palavra em cada
+ * linha.
  */
 public class Ex01_NomeCompleto {
     public static void main(String[] args) {

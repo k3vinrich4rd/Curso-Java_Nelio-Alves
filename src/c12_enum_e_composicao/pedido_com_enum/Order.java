@@ -1,9 +1,13 @@
 package c12_enum_e_composicao.pedido_com_enum;
 
 import c12_enum_e_composicao.pedido_com_enum.enums.OrderStatus;
-
 import java.util.Date;
 
+/**
+ * Pedido que tem um status do tipo enum.
+ * <p>Por que: status não é texto solto.
+ * <p>Observe: o toString mostra o nome da constante.
+ */
 public class Order {
     private Integer id;
     private Date instant;

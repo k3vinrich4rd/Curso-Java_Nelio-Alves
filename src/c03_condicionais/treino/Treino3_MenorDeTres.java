@@ -1,7 +1,11 @@
 package c03_condicionais.treino;
 
 import java.util.Scanner;
-//Proposta do código: Exibir o menor numero na tela
+
+/**
+ * <p><b>Treina:</b> comparar três valores, inclusive com empate.
+ * <p>Enunciado: Proposta do código: Exibir o menor numero na tela
+ */
 public class Treino3_MenorDeTres {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

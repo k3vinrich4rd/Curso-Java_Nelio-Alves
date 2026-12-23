@@ -3,6 +3,9 @@ package c03_condicionais.exercicios.versao_melhorada;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> separar o cálculo do imposto em um método.
+ */
 public class Ex08_ImpostoDeRenda {
     public static void main(String[] args) {
         // Usando try-with-resources para garantir que o Scanner seja fechado automaticamente

@@ -1,10 +1,13 @@
 package c04_repeticao.para_for.exercicios;
-/*
-Fazer um programa para ler um número N. Depois leia N pares de números e mostre a divisão do primeiro pelo
-segundo. Se o denominador for igual a zero, mostrar a mensagem "divisao impossivel".
- */
+
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> evitar divisão por zero e usar cast para não fazer divisão inteira.
+ * <p>Enunciado: Fazer um programa para ler um número N. Depois leia N pares de números e mostre a
+ * divisão do primeiro pelo segundo. Se o denominador for igual a zero, mostrar a mensagem "divisao
+ * impossivel".
+ */
 public class Ex04_Divisao {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

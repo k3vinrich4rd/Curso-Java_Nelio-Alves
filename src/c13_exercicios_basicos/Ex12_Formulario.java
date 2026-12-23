@@ -2,9 +2,10 @@ package c13_exercicios_basicos;
 
 import java.util.Scanner;
 
-/*
-12 - Crie um algoritmo que solicite o nome, o endereço e o telefone do usuário
- e depois mostra os dados digitados em uma única linha.
+/**
+ * <p><b>Treina:</b> várias leituras e saída em uma linha.
+ * <p>Enunciado: 12 - Crie um algoritmo que solicite o nome, o endereço e o telefone do usuário e depois
+ * mostra os dados digitados em uma única linha.
  */
 public class Ex12_Formulario {
     public static void main(String[] args) {

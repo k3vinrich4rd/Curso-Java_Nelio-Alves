@@ -2,6 +2,11 @@ package c01_entrada_e_saida.exercicios;
 
 import java.util.Locale;
 
+/**
+ * <p><b>Treina:</b> printf e println com %s, %.2f e %.3f; Locale.
+ * <p>Enunciado: Imprimir os dados de dois produtos e um registro, com e sem arredondamento, e o
+ * separador decimal americano.
+ */
 public class ExercicioDeFixacaoV1 {
     public static void main(String[] args) {
 
@@ -15,7 +20,6 @@ public class ExercicioDeFixacaoV1 {
         double price1 = 2100.0;
         double price2 = 650.50;
         double measure = 53.234567;
-
 
         System.out.println("Products:");
         System.out.printf("%s, which price is $ %.2f\n", product1, price1);

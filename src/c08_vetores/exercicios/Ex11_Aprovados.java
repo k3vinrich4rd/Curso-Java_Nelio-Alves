@@ -2,6 +2,9 @@ package c08_vetores.exercicios;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> vetores paralelos e média de duas notas (parênteses!).
+ */
 public class Ex11_Aprovados {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
@@ -19,7 +22,6 @@ public class Ex11_Aprovados {
             firstNote[i] = input.nextDouble();
             secondNote[i] = input.nextDouble();
         }
-
 
         double average = 0;
         System.out.println("Approved students: ");

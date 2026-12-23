@@ -1,5 +1,10 @@
 package c09_listas.exercicio_funcionarios;
 
+/**
+ * Funcionário com id, nome e salário encapsulados.
+ * <p>Por que: o salário sobe por increaseSalary (porcentagem); o enunciado não quer alteração livre.
+ * <p>Observe: o setSalary ainda existe e contraria essa ideia do enunciado.
+ */
 public class Employee {
 //Parte 1
     private Integer id;
@@ -42,7 +47,6 @@ public class Employee {
 
     public void increaseSalary(double percentage) {
         salary += salary * percentage / 100.0;
-
 
     }
 

@@ -2,8 +2,10 @@ package c13_exercicios_basicos;
 
 import java.util.Scanner;
 
-/*
-10 - Crie um algoritmo que leia o primeiro nome do usuário e escreva uma saudação para ele.
+/**
+ * <p><b>Treina:</b> nextLine e concatenação.
+ * <p>Enunciado: 10 - Crie um algoritmo que leia o primeiro nome do usuário e escreva uma saudação para
+ * ele.
  */
 public class Ex10_Saudacao {
     public static void main(String[] args) {

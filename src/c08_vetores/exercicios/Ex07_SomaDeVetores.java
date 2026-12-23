@@ -2,6 +2,9 @@ package c08_vetores.exercicios;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> somar posição a posição.
+ */
 public class Ex07_SomaDeVetores { //Soma dos vetores
     public static void main(String[] args) {
 

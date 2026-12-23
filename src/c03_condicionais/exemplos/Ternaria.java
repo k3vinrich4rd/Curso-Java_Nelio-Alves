@@ -2,6 +2,11 @@ package c03_condicionais.exemplos;
 
 import java.util.Scanner;
 
+/**
+ * Operador ternário: condição ? valorSeVerdadeiro : valorSeFalso.
+ * <p>Por que: escolhe um VALOR em uma linha, sem if/else.
+ * <p>Observe: preço 10 dá desconto 1.0 (10%); preço 30 dá 1.5 (5%).
+ */
 public class Ternaria {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

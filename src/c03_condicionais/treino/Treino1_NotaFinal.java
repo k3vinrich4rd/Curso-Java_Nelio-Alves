@@ -2,7 +2,11 @@ package c03_condicionais.treino;
 
 import java.util.Scanner;
 
-//Proposta do código: Somar as notas e se foi inferior a 60,00 exibir na tela com uma mensagem
+/**
+ * <p><b>Treina:</b> somar notas e avisar reprovação.
+ * <p>Enunciado: Proposta do código: Somar as notas e se foi inferior a 60,00 exibir na tela com uma
+ * mensagem
+ */
 public class Treino1_NotaFinal {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

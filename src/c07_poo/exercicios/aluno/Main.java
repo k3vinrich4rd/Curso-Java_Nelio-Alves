@@ -2,6 +2,11 @@ package c07_poo.exercicios.aluno;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> aprovado ou reprovado (mínimo 60).
+ * <p>Enunciado: Ler o nome e três notas; mostrar a nota final, PASS ou FAILED e quantos pontos
+ * faltaram.
+ */
 public class Main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);

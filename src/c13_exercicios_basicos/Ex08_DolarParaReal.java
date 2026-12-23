@@ -2,9 +2,10 @@ package c13_exercicios_basicos;
 
 import java.util.Scanner;
 
-/*
-8 - Crie um algoritmo que lê um valor real em dólar, e converte o valor para reais.
-	Considere que a cotação é US$ 1 = R$ 1,82.
+/**
+ * <p><b>Treina:</b> conversão com taxa fixa.
+ * <p>Enunciado: 8 - Crie um algoritmo que lê um valor real em dólar, e converte o valor para reais.
+ * Considere que a cotação é US$ 1 = R$ 1,82.
  */
 public class Ex08_DolarParaReal {
     public static void main(String[] args) {
@@ -18,7 +19,5 @@ public class Ex08_DolarParaReal {
         System.out.printf("\nThe result of the conversion into real will be: R$ %.2f ", realBrazilian);
         input.close();
 
-
     }
 }
-

@@ -2,6 +2,9 @@ package c08_vetores.exercicios;
 
 import java.util.Scanner;
 
+/**
+ * <p><b>Treina:</b> filtrar e contar.
+ */
 public class Ex05_NumerosPares { //Números pares
     public static void main(String[] args) {
 
@@ -29,6 +32,5 @@ public class Ex05_NumerosPares { //Números pares
         input.close();
 
     }
-
 
 }
